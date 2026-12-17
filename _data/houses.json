@@ -990,18 +990,18 @@
    "building_type": "Possible house",
    "type_class": "House",
    "confidence": "low",
-   "mapping_confidence": "pending",
+   "mapping_confidence": "high",
    "verification_status": "partial",
-   "analysis_status": "pending",
+   "analysis_status": "drawn",
    "area_raw": "",
    "area_m2": null,
    "first_published_by": "Courtois 1951 (city plan)",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "",
+   "notes": "No excavator describes this block, and Germain's catalogue of the town's mosaics has no entry for it [Germain 1969: 18-19]. It is still empty on Ballu's plan of the excavations [Ballu 1911a: folding plate], and it isn't among the ten blocks he says he cleared in 1911 to finish the north-east quarter [Ballu 1912: 491], so it was cleared later; Christofle has everything inside the city walls cleared by 1932 [Christofle 1935: 84]. Courtois's city plan draws four rows of rooms but no doors [Courtois 1951], and Wilson follows him [Wilson 2001: 279, fig. 12.08]. On the ground the south and north walls and most of the long wall in the north half show well, the rest more faintly, but the middle wall runs straight where both plans step it, and their short walls in the west rooms don't show at all.",
    "sample": false,
-   "notes_html": ""
+   "notes_html": "No excavator describes this block, and Germain's catalogue of the town's mosaics has no entry for it [Germain 1969: 18-19]. It is still empty on Ballu's plan of the excavations [Ballu 1911a: folding plate], and it isn't among the ten blocks he says he cleared in 1911 to finish the north-east quarter [Ballu 1912: 491], so it was cleared later; Christofle has everything inside the city walls cleared by 1932 [Christofle 1935: 84]. Courtois's city plan draws four rows of rooms but no doors [Courtois 1951], and Wilson follows him [Wilson 2001: 279, fig. 12.08]. On the ground the south and north walls and most of the long wall in the north half show well, the rest more faintly, but the middle wall runs straight where both plans step it, and their short walls in the west rooms don't show at all."
   },
   {
    "grid_id": "TIMG.NE.I17",
