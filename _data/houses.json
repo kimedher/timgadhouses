@@ -1259,18 +1259,18 @@
    "building_type": "Possible house",
    "type_class": "House",
    "confidence": "low",
-   "mapping_confidence": "pending",
+   "mapping_confidence": "high",
    "verification_status": "partial",
-   "analysis_status": "pending",
+   "analysis_status": "drawn",
    "area_raw": "",
    "area_m2": null,
    "first_published_by": "Courtois 1951 (city plan)",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "",
+   "notes": "No excavator describes this block, and Germain's catalogue of the town's mosaics has no entry for it [Germain 1969: 15-16]. It is still empty on Ballu's plan of the excavations [Ballu 1911a: folding plate], and it isn't among the ten blocks he says he cleared in 1911 to finish the north-east quarter [Ballu 1912: 491]; Christofle has everything inside the city walls cleared by 1932 [Christofle 1935: 84]. Courtois's city plan draws only the outer walls and a few walls inside, all stopping free, and no doors [Courtois 1951], and Wilson follows him [Wilson 2001: 279, fig. 12.08]. On the ground the outer walls show well, along with a few walls in the west half that neither plan has; the middle and east of the block are open.",
    "sample": false,
-   "notes_html": ""
+   "notes_html": "No excavator describes this block, and Germain's catalogue of the town's mosaics has no entry for it [Germain 1969: 15-16]. It is still empty on Ballu's plan of the excavations [Ballu 1911a: folding plate], and it isn't among the ten blocks he says he cleared in 1911 to finish the north-east quarter [Ballu 1912: 491]; Christofle has everything inside the city walls cleared by 1932 [Christofle 1935: 84]. Courtois's city plan draws only the outer walls and a few walls inside, all stopping free, and no doors [Courtois 1951], and Wilson follows him [Wilson 2001: 279, fig. 12.08]. On the ground the outer walls show well, along with a few walls in the west half that neither plan has; the middle and east of the block are open."
   },
   {
    "grid_id": "TIMG.NE.I23",
