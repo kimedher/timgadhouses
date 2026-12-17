@@ -1,0 +1,420 @@
+---
+permalink: /grid/viewer.html
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timgad Insula Grid | Houses of Roman Timgad</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Montserrat:wght@300;400;500;600;700&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif; padding: 18px; background: #fafafa; color: #222; }
+h1 { font-family: 'Fraunces', 'Iowan Old Style', Georgia, serif; font-weight: 600; font-size: 22px; margin-bottom: 4px; }
+.subtitle { font-size: 11px; color: #555; margin-bottom: 14px; line-height: 1.5; }
+.tabs { display: flex; gap: 6px; margin-bottom: 14px; flex-wrap: wrap; }
+.tab { padding: 7px 14px; border: 1px solid #bbb; border-radius: 5px; background: #fff; cursor: pointer; font-size: 11px; font-weight: 600; font-family: inherit; }
+.tab.active { background: #2C3E50; color: #fff; border-color: #2C3E50; }
+.legend { display: flex; gap: 14px; margin-bottom: 12px; font-size: 10px; align-items: center; flex-wrap: wrap; }
+.legend-item { display: flex; align-items: center; gap: 4px; }
+.legend-swatch { width: 13px; height: 13px; border-radius: 2px; border: 2px solid; }
+.grid-wrap { overflow-x: auto; }
+.grid-row { display: flex; align-items: center; margin-bottom: 0; }
+.row-label { width: 90px; text-align: right; padding-right: 6px; flex-shrink: 0; }
+.row-label .num { font-weight: 700; font-size: 13px; }
+.row-label .street { font-size: 6.5px; color: #888; line-height: 1.15; }
+.col-headers { display: flex; margin-left: 90px; margin-bottom: 0; }
+.col-header { width: 90px; text-align: center; flex-shrink: 0; }
+.col-header .letter { font-weight: 700; font-size: 13px; }
+.col-header .street { font-size: 6.5px; color: #888; line-height: 1.1; white-space: pre-line; }
+.cell { width: 86px; height: 72px; border: 2px solid #bdbdbd; border-radius: 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0 2px; font-size: 8px; text-align: center; padding: 2px; position: relative; background: #f5f5f5; cursor: pointer; flex-shrink: 0; }
+.cell.house { background: #D1ECF9; border-color: #56AEDC; color: #14506E; }
+.cell.baths { background: #FCE0EB; border-color: #E5679C; color: #96345E; }
+.cell.public { background: #D8BEE3; border-color: #9B59B6; color: #5B2C6F; }
+.cell.probable { background: #E6F0F6; border-color: #8FBDCF; color: #2F5F73; }
+.cell.unknown { background: #E9EDED; border-color: #95A5A6; color: #6E7B7C; }
+.cell.unexcavated { background: #fbfbfb; border-style: dashed; border-color: #c4c4c4; color: #9e9e9e; }
+.cell.selected { background: #FFEBEE !important; border-color: #D32F2F !important; box-shadow: 0 0 8px rgba(211,47,47,0.4); }
+.cell .tid { font-weight: 700; font-size: 9px; color: #333; }
+.cell .label { font-size: 7px; line-height: 1.12; white-space: pre-line; }
+.cell .germain { position: absolute; top: 1px; right: 3px; font-size: 7px; color: #7B1FA2; font-weight: 600; }
+.cell .quad-tag { position: absolute; top: 1px; left: 3px; font-size: 6px; font-weight: 700; }
+.cell .quad-tag.nw { color: #2E7D32; }
+.cell .quad-tag.ne { color: #1565C0; }
+.cell .quad-tag.sw { color: #E65100; }
+.cell .quad-tag.se { color: #6A1B9A; }
+.cell .coord-sub { font-size: 6px; color: #999; }
+.dm-bar { height: 22px; display: flex; align-items: center; background: #F3E2B5; border-top: 3px solid #A48227; border-bottom: 3px solid #A48227; font-size: 10px; font-weight: 700; color: #8A6D21; margin-left: 90px; margin-bottom: 0; }
+.cm-spacer { width: 6px; flex-shrink: 0; margin: 0 1px; }
+.cm-solid { background: #E5B636; border-radius: 1px; }
+.cm-dash { background: repeating-linear-gradient(to bottom, #E5B636 0px, #E5B636 6px, transparent 6px, transparent 12px); border-radius: 1px; }
+.cm-note { margin-left: 90px; margin-top: 6px; display: flex; font-size: 9px; color: #A48227; font-weight: 600; }
+.grid-inner { position: relative; display: inline-block; }
+.quad-label { font-size: 11px; font-weight: 700; padding: 4px 8px; border-radius: 4px; margin: 0 4px; }
+.quad-label.nw { background: #E8F5E9; color: #2E7D32; }
+.quad-label.ne { background: #E3F2FD; color: #1565C0; }
+.quad-label.sw { background: #FFF3E0; color: #E65100; }
+.quad-label.se { background: #F3E5F5; color: #6A1B9A; }
+.detail { background: #fff; border: 2px solid #D32F2F; border-radius: 8px; padding: 14px; margin-top: 14px; max-width: 660px; }
+.detail h3 { color: #D32F2F; margin-bottom: 6px; font-size: 15px; }
+.detail-grid { display: grid; grid-template-columns: 160px 1fr; gap: 3px 10px; font-size: 12px; }
+.detail-grid .lbl { font-weight: 600; }
+.fab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; max-width: 720px; }
+.fab-card { padding: 10px; background: #DFF1FB; border: 2px solid #56AEDC; border-radius: 6px; cursor: pointer; }
+.fab-card.selected { background: #FFEBEE; border-color: #D32F2F; }
+.fab-card .fid { font-weight: 700; font-size: 14px; color: #14506E; }
+.fab-card .fname { font-size: 11px; font-weight: 600; }
+.fab-card .fdetail { font-size: 9px; color: #555; }
+.fab-card .ftid { font-size: 9px; color: #6A1B9A; margin-top: 3px; font-weight: 600; }
+.system-key { margin-top: 20px; padding: 14px; background: #f5f5f5; border-radius: 8px; font-size: 10.5px; line-height: 1.65; max-width: 960px; }
+.system-key h3 { font-size: 12px; margin-bottom: 5px; }
+.system-key strong { font-weight: 700; }
+.section-title { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+.section-sub { font-size: 10px; color: #666; margin-bottom: 10px; }
+.source-note { margin-top: 12px; font-size: 9px; color: #888; line-height: 1.5; max-width: 960px; }
+.quad-header-row { display: flex; align-items: center; margin-left: 90px; margin-bottom: 0; }
+.scroll-hint { display: none; }
+@media (max-width: 900px) {
+  body { padding: 12px 10px; }
+  h1 { font-size: 19px; }
+  .scroll-hint { display: block; font-size: 10px; color: #666; margin-bottom: 6px; }
+  .detail { max-width: none; }
+  .system-key { font-size: 11px; }
+}
+</style>
+<style>
+.cell.house.sample { border-width: 3px; border-color: #14506E; }
+.cell .sample-tick { position: absolute; bottom: 1px; right: 3px; font-size: 8px; color: #14506E; font-weight: 700; }
+.fab-card .mapbadge { display: inline-block; font-size: 7.5px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-top: 2px; }
+.mapbadge.high { background: #C8E6C9; color: #1B5E20; }
+.mapbadge.medium { background: #E3F2FD; color: #0D47A1; }
+.mapbadge.low { background: #FFE0B2; color: #E65100; }
+.mapbadge.pending { background: #ECEFF1; color: #546E7A; }
+.detail .cat-link { display: inline-block; margin-top: 6px; font-size: 10px; color: #1B6B6F; font-weight: 700; }
+.detail h4 { margin: 8px 0 2px; font-size: 12px; }
+.detail .fr { font-style: italic; font-weight: 400; color: #666; }
+.detail .note-text { font-size: 10px; line-height: 1.5; }
+.stats-banner { background: #fff; border: 1px solid #bbb; border-left: 4px solid #43A047; border-radius: 6px; padding: 10px 14px; margin-bottom: 12px; font-size: 11.5px; line-height: 1.65; max-width: 960px; }
+.stats-banner .pointer { display: block; margin-top: 4px; font-weight: 600; }
+.an-pill { display: inline-block; font-size: 6.5px; font-weight: 700; color: #14506E; background: #fff; border: 1px solid #14506E; border-radius: 999px; padding: 0 4px; line-height: 1.5; }
+.an-pill.an-interpreted { background: #56AEDC; color: #fff; border-color: #56AEDC; }
+.cell .an-mark { position: absolute; bottom: 1px; left: 3px; }
+.cell .dual-house { color: #14506E; font-weight: 600; }
+.legend .an-pill { font-size: 8px; padding: 0 6px; }
+.fab-card .anbadge { display: inline-block; font-size: 7.5px; font-weight: 700; padding: 1px 6px; border-radius: 999px; margin-top: 2px; }
+.anbadge.an-pending { background: #EEEEEE; color: #616161; }
+.anbadge.an-notdrawable { background: #F5F5F5; color: #757575; border: 1px dashed #BDBDBD; }
+.anbadge.an-drawn { background: #fff; color: #14506E; border: 1px solid #14506E; }
+.anbadge.an-interpreted { background: #56AEDC; color: #fff; }
+</style>
+</head>
+<body>
+<h1>Timgad Insula Grid: Quadrant Reference System</h1>
+<p class="subtitle">Quadrant-based Fiorelli-style system anchored at the Cardo Maximus / Decumanus Maximus intersection.<br>
+Four intramural quadrants (NW, NE, SW, SE) with <em>insulae</em> numbered outward from the axes.<br>
+Format: <strong>TIMG.NW.I5</strong> (site.quadrant.insula), with optional house suffix <strong>.H3</strong> for multi-unit <em>insulae</em>.<br>
+House data reads live from the project database, the same file that powers the <a href="/houses/catalog/" target="_top">house catalog</a>.<br>
+Click any block for its database record and concordance. Purple <span style="color:#7B1FA2;font-weight:700">G:##</span> = Germain 1969 insula number.<br>
+Block colours follow the database's three tiers of evidence (documented, probable, possible), and a small tag marks the houses already redrawn in the GIS.</p>
+
+<div class="tabs">
+  <button class="tab active" onclick="showView('main',this)">Intramural Grid (4 Quadrants)</button>
+  <button class="tab" onclick="showView('enw',this)">E-NW (Extramural)</button>
+  <button class="tab" onclick="showView('ene',this)">E-NE (Extramural)</button>
+  <button class="tab" onclick="showView('ese',this)">E-SE (Extramural)</button>
+  <button class="tab" onclick="showView('esw',this)">E-SW (Extramural)</button>
+  <button class="tab" onclick="showView('unk',this)">Unlocated</button>
+</div>
+
+<div class="stats-banner" id="stats-banner"></div>
+
+<div class="legend">
+  <div class="legend-item"><div class="legend-swatch" style="background:#D1ECF9;border-color:#56AEDC"></div>Documented house(s) (H)</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#E6F0F6;border-color:#8FBDCF"></div>Probable house(s)</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#E9EDED;border-color:#95A5A6"></div>Possible house (not yet securely documented)</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#f5f5f5;border-color:#bdbdbd"></div>No house record yet</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#fbfbfb;border-color:#c4c4c4;border-style:dashed"></div>Unexcavated block</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#D1ECF9;border-color:#14506E;border-width:3px"></div>&#10003; Full record in catalog</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#FCE0EB;border-color:#E5679C"></div>Baths (B)</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#D8BEE3;border-color:#9B59B6"></div>Public (P)</div>
+  <div class="legend-item"><span class="an-pill">drawn</span> redrawn in the GIS as measurable vector geometry</div>
+  <div class="legend-item"><span class="an-pill an-interpreted">interpreted</span> redrawn, then analysed room by room</div>
+  <div class="legend-item"><span style="color:#7B1FA2;font-weight:700;font-size:9px">G:##</span> = Germain 1969 #</div>
+</div>
+
+<p class="scroll-hint">The grid is wider than a phone screen, so swipe sideways within it to pan across the city.</p>
+
+<div id="view-main"></div>
+<div id="view-enw" style="display:none"></div>
+<div id="view-ene" style="display:none"></div>
+<div id="view-ese" style="display:none"></div>
+<div id="view-esw" style="display:none"></div>
+<div id="view-unk" style="display:none"></div>
+<div id="detail-panel"></div>
+
+<div class="system-key">
+  <h3>Numbering System Key</h3>
+  <p><strong>Format:</strong> TIMG.{Quadrant}.I{n} (e.g., TIMG.NW.I1 = the <em>insula</em> at the NW corner of the CM/DM intersection). For individual houses within an <em>insula</em>, append .H{n} (e.g., TIMG.SE.I16.H1).</p>
+  <p><strong>Quadrant origin:</strong> The Cardo Maximus (between C5-C6) and Decumanus Maximus (between R6-R7) divide the Trajanic city into four quadrants. Insula I1 in each quadrant is the block touching both axes.</p>
+  <p><strong>Numbering direction:</strong> <em>Insulae</em> are numbered outward from the CM/DM intersection, proceeding row by row toward the city walls.</p>
+  <p><strong>Quadrant sizes:</strong> NW = 5 cols x 6 rows = 30 <em>insulae</em>. NE = 6 cols x 6 rows = 36 <em>insulae</em>. SW = 5 cols x 6 rows = 30 <em>insulae</em>. SE = 6 cols x 6 rows = 36 <em>insulae</em>. Total = 132.</p>
+  <p><strong>Building prefixes:</strong> H = House (domestic), P = Public building (forum, theatre, library), B = Baths (thermal complexes).</p>
+  <p><strong>Extramural quadrants:</strong> E-NW, E-NE, E-SW, E-SE name the suburbs outside the Trajanic walls by the same compass quarters, following the roads out of the city rather than lines ruled straight off the grid. Houses that cannot yet be placed on the grid are listed under Unlocated.</p>
+  <p><strong>Block colours</strong> follow the three tiers of evidence the project database assigns to each house. <strong>Blue cells</strong> hold at least one <em>documented</em> house, one the excavation record describes and locates. <strong>Pale blue cells</strong> hold only <em>probable</em> houses, buildings the record treats as houses without describing them as such in full, most of them the blocks of the north-east and south-east quarters that Ballu's reports list house by house. <strong>Grey cells</strong> hold only <em>possible</em> houses. Pale cells have no house record, and those outlined in dashes are blocks that have not been excavated. Where the catalog holds records for a block, their names are shown; where a block carries several tiers, the colour follows the strongest. The house's own placement confidence (certain, probable, uncertain) is given in the detail panel and on its catalog card. A thick border and &#10003; mark houses whose full record is published in the <a href="/houses/catalog/" target="_top">catalog</a>.</p>
+  <p><strong>Analysis tags</strong> follow the catalog's vocabulary: <em>drawn</em> marks a house whose plan has been redrawn in the GIS as measurable vector geometry, graded wall by wall and doorway by doorway against the satellite imagery and the published plans; <em>interpreted</em> marks a house that has also been analysed room by room (convex spaces, access graph, depth from the street), with the results on its catalog card. Where a block holds several houses, the tag shows the furthest stage reached.</p>
+  <p><strong>Monuments</strong> (the Forum, Theatre, baths, library, and markets) are placed by overlaying the quadrant grid on the georeferenced city plan, so their blocks match what a visitor sees on the ground. Where a monument's footprint covers a block that also carries a house record (the Library and the Eastern Market, both built over earlier houses, and the south-west corner of the Forum, where a house stood inside the Forum's own buildings), the block is shaded as the monument and the house record is in the block's detail panel.</p>
+  <p style="color:#7B1FA2"><strong>Purple G:## labels</strong> = Germain 1969 insula number. Her plan and catalog number the blocks west to east along each row, working row by row from the north wall (R1 holds 1-11, down to R6 with 56-66); the numbers shown north of the Decumanus follow that scheme, and every number printed on her plan there matches it. South of the Decumanus her numbering passes over the great monuments, so numbers appear only on the blocks her plan itself labels.</p>
+</div>
+
+<p class="source-note"><strong>Sources:</strong> Wilson 2001 annotated plan (C1-C11 x R1-R12 grid); Germain 1969 numbered plan and mosaic catalog; Ballu 1903 street-by-street descriptions; Ballu 1911 quarter descriptions; Rebuffat 1969/1974 peristyle house catalog. House assignments and records: the project house database. Monument positions cross-checked against the project's georeferenced plan overlays (satellite imagery with the published city plans).</p>
+<script>
+const HOUSES = {{ site.data.houses.houses | jsonify }};
+const LOC_LABELS = { high: "certain", medium: "probable", low: "uncertain", pending: "not yet rated" };
+const AN_LABELS = { pending: "pending", notdrawable: "not drawable", drawn: "drawn", interpreted: "interpreted" };
+const NB = {"C1.R1":{"q":"NW","qi":30,"tid":"TIMG.NW.I30","g":"1","s":"doc"},"C2.R1":{"q":"NW","qi":29,"tid":"TIMG.NW.I29","g":"2","s":"doc"},"C3.R1":{"q":"NW","qi":28,"tid":"TIMG.NW.I28","g":"3","s":"doc"},"C4.R1":{"q":"NW","qi":27,"tid":"TIMG.NW.I27","g":"4","s":"doc"},"C5.R1":{"q":"NW","qi":26,"tid":"TIMG.NW.I26","g":"5","s":"doc"},"C6.R1":{"q":"NE","qi":31,"tid":"TIMG.NE.I31","g":"6","t":"baths","l":"Small N.\nBaths"},"C7.R1":{"q":"NE","qi":32,"tid":"TIMG.NE.I32","g":"7","s":"doc"},"C8.R1":{"q":"NE","qi":33,"tid":"TIMG.NE.I33","g":"8","s":"prob"},"C9.R1":{"q":"NE","qi":34,"tid":"TIMG.NE.I34","g":"9","s":"prob"},"C10.R1":{"q":"NE","qi":35,"tid":"TIMG.NE.I35","g":"10","s":"prob"},"C11.R1":{"q":"NE","qi":36,"tid":"TIMG.NE.I36","g":"11","t":"baths","l":"Small NE\nBaths","n":"Small North-Eastern Baths (Petits thermes du Nord-Est), found in 1907 in the north-east angle of the walls (Ballu 1911: 109-111)"},"C1.R2":{"q":"NW","qi":25,"tid":"TIMG.NW.I25","g":"12","s":"doc"},"C2.R2":{"q":"NW","qi":24,"tid":"TIMG.NW.I24","g":"13","s":"doc"},"C3.R2":{"q":"NW","qi":23,"tid":"TIMG.NW.I23","g":"14","s":"doc"},"C4.R2":{"q":"NW","qi":22,"tid":"TIMG.NW.I22","g":"15","s":"doc"},"C5.R2":{"q":"NW","qi":21,"tid":"TIMG.NW.I21","g":"16","s":"doc"},"C6.R2":{"q":"NE","qi":25,"tid":"TIMG.NE.I25","g":"17","s":"doc"},"C7.R2":{"q":"NE","qi":26,"tid":"TIMG.NE.I26","g":"18","s":"doc"},"C8.R2":{"q":"NE","qi":27,"tid":"TIMG.NE.I27","g":"19","s":"prob"},"C9.R2":{"q":"NE","qi":28,"tid":"TIMG.NE.I28","g":"20","s":"prob"},"C10.R2":{"q":"NE","qi":29,"tid":"TIMG.NE.I29","g":"21","s":"prob"},"C11.R2":{"q":"NE","qi":30,"tid":"TIMG.NE.I30","g":"22","s":"prob"},"C1.R3":{"q":"NW","qi":20,"tid":"TIMG.NW.I20","g":"23","s":"doc"},"C2.R3":{"q":"NW","qi":19,"tid":"TIMG.NW.I19","g":"24","s":"doc"},"C3.R3":{"q":"NW","qi":18,"tid":"TIMG.NW.I18","g":"25","s":"doc"},"C4.R3":{"q":"NW","qi":17,"tid":"TIMG.NW.I17","g":"26","s":"doc"},"C5.R3":{"q":"NW","qi":16,"tid":"TIMG.NW.I16","g":"27","s":"doc"},"C6.R3":{"q":"NE","qi":19,"tid":"TIMG.NE.I19","g":"28","s":"doc"},"C7.R3":{"q":"NE","qi":20,"tid":"TIMG.NE.I20","g":"29","s":"doc"},"C8.R3":{"q":"NE","qi":21,"tid":"TIMG.NE.I21","g":"30","s":"prob"},"C9.R3":{"q":"NE","qi":22,"tid":"TIMG.NE.I22","g":"31","s":"pos"},"C10.R3":{"q":"NE","qi":23,"tid":"TIMG.NE.I23","g":"32","s":"prob"},"C11.R3":{"q":"NE","qi":24,"tid":"TIMG.NE.I24","g":"33","s":"pos"},"C1.R4":{"q":"NW","qi":15,"tid":"TIMG.NW.I15","g":"34","s":"doc"},"C2.R4":{"q":"NW","qi":14,"tid":"TIMG.NW.I14","g":"35","s":"doc"},"C3.R4":{"q":"NW","qi":13,"tid":"TIMG.NW.I13","g":"36","s":"doc"},"C4.R4":{"q":"NW","qi":12,"tid":"TIMG.NW.I12","g":"37","s":"doc"},"C5.R4":{"q":"NW","qi":11,"tid":"TIMG.NW.I11","g":"38","s":"doc"},"C6.R4":{"q":"NE","qi":13,"tid":"TIMG.NE.I13","g":"39","s":"doc"},"C7.R4":{"q":"NE","qi":14,"tid":"TIMG.NE.I14","g":"40","s":"doc"},"C8.R4":{"q":"NE","qi":15,"tid":"TIMG.NE.I15","g":"41","s":"doc"},"C9.R4":{"q":"NE","qi":16,"tid":"TIMG.NE.I16","g":"42","s":"pos"},"C10.R4":{"q":"NE","qi":17,"tid":"TIMG.NE.I17","g":"43","s":"pos"},"C11.R4":{"q":"NE","qi":18,"tid":"TIMG.NE.I18","g":"44","s":"prob"},"C1.R5":{"q":"NW","qi":10,"tid":"TIMG.NW.I10","g":"45","s":"doc"},"C2.R5":{"q":"NW","qi":9,"tid":"TIMG.NW.I9","g":"46","s":"doc"},"C3.R5":{"q":"NW","qi":8,"tid":"TIMG.NW.I8","g":"47","s":"doc"},"C4.R5":{"q":"NW","qi":7,"tid":"TIMG.NW.I7","g":"48","s":"doc"},"C5.R5":{"q":"NW","qi":6,"tid":"TIMG.NW.I6","g":"49","s":"doc"},"C6.R5":{"q":"NE","qi":7,"tid":"TIMG.NE.I7","g":"50","s":"pos","t":"public","l":"Library","n":"Public building; Germain insula 50"},"C7.R5":{"q":"NE","qi":8,"tid":"TIMG.NE.I8","g":"51","s":"doc"},"C8.R5":{"q":"NE","qi":9,"tid":"TIMG.NE.I9","g":"52","s":"doc"},"C9.R5":{"q":"NE","qi":10,"tid":"TIMG.NE.I10","g":"53","s":"doc"},"C10.R5":{"q":"NE","qi":11,"tid":"TIMG.NE.I11","g":"54","s":"pos"},"C11.R5":{"q":"NE","qi":12,"tid":"TIMG.NE.I12","g":"55","s":"prob"},"C1.R6":{"q":"NW","qi":5,"tid":"TIMG.NW.I5","g":"56","s":"doc"},"C2.R6":{"q":"NW","qi":4,"tid":"TIMG.NW.I4","g":"57","s":"doc"},"C3.R6":{"q":"NW","qi":3,"tid":"TIMG.NW.I3","g":"58","s":"doc"},"C4.R6":{"q":"NW","qi":2,"tid":"TIMG.NW.I2","g":"59","s":"doc"},"C5.R6":{"q":"NW","qi":1,"tid":"TIMG.NW.I1","g":"60","s":"doc"},"C6.R6":{"q":"NE","qi":1,"tid":"TIMG.NE.I1","g":"61","s":"doc"},"C7.R6":{"q":"NE","qi":2,"tid":"TIMG.NE.I2","g":"62","s":"doc"},"C8.R6":{"q":"NE","qi":3,"tid":"TIMG.NE.I3","g":"63","s":"doc"},"C9.R6":{"q":"NE","qi":4,"tid":"TIMG.NE.I4","g":"64","s":"doc"},"C10.R6":{"q":"NE","qi":5,"tid":"TIMG.NE.I5","g":"65","t":"baths","l":"Great E.\nBaths","n":"Great Eastern Baths, with about 49 m of frontage on the Decumanus, 12 m from the Mascula gate"},"C11.R6":{"q":"NE","qi":6,"tid":"TIMG.NE.I6","g":"66","t":"baths","l":"Great E.\nBaths","n":"Great Eastern Baths, eastern section by the Mascula gate"},"C1.R7":{"q":"SW","qi":5,"tid":"TIMG.SW.I5","s":"doc","g":"67-75"},"C2.R7":{"q":"SW","qi":4,"tid":"TIMG.SW.I4","s":"doc"},"C3.R7":{"q":"SW","qi":3,"tid":"TIMG.SW.I3","s":"doc"},"C4.R7":{"q":"SW","qi":2,"tid":"TIMG.SW.I2","t":"public","l":"FORUM\n(west)","n":"Western range of the Forum precinct (curia and temple side)"},"C5.R7":{"q":"SW","qi":1,"tid":"TIMG.SW.I1","t":"public","l":"FORUM","n":"Forum piazza, entered by steps from the Decumanus Maximus"},"C6.R7":{"q":"SE","qi":1,"tid":"TIMG.SE.I1","t":"public","l":"FORUM\n(east)","n":"Eastern range of the Forum precinct (basilica side)"},"C7.R7":{"q":"SE","qi":2,"tid":"TIMG.SE.I2","g":"70","s":"doc"},"C8.R7":{"q":"SE","qi":3,"tid":"TIMG.SE.I3","s":"pos","t":"public","l":"Eastern\nMarket","n":"Market with semicircular ranges of stalls, south of the Decumanus"},"C9.R7":{"q":"SE","qi":4,"tid":"TIMG.SE.I4","g":"72","s":"prob"},"C10.R7":{"q":"SE","qi":5,"tid":"TIMG.SE.I5","g":"73","s":"doc"},"C11.R7":{"q":"SE","qi":6,"tid":"TIMG.SE.I6","s":"doc"},"C1.R8":{"q":"SW","qi":10,"tid":"TIMG.SW.I5","g":"75","s":"doc"},"C2.R8":{"q":"SW","qi":9,"tid":"TIMG.SW.I9","s":"doc"},"C3.R8":{"q":"SW","qi":8,"tid":"TIMG.SW.I8","s":"doc"},"C4.R8":{"q":"SW","qi":7,"tid":"TIMG.SW.I7","t":"public","l":"FORUM\n(SW)","n":"South-west corner of the Forum's buildings, where Ballu found a house behind the Forum's prison and guard's room, at the corner of the street to the theatre and the street behind the Curia (Ballu 1897b: 120, 140)","s":"prob"},"C5.R8":{"q":"SW","qi":6,"tid":"TIMG.SW.I6","t":"public","l":"FORUM\n(south)","n":"Southern part of the Forum piazza and precinct"},"C6.R8":{"q":"SE","qi":7,"tid":"TIMG.SE.I7","t":"public","l":"FORUM\n(SE)","n":"South-eastern side of the Forum precinct"},"C7.R8":{"q":"SE","qi":8,"tid":"TIMG.SE.I8","s":"unx"},"C8.R8":{"q":"SE","qi":9,"tid":"TIMG.SE.I9","s":"unx"},"C9.R8":{"q":"SE","qi":10,"tid":"TIMG.SE.I10","g":"79","t":"baths","l":"Small E.\nBaths","n":"Small Eastern Baths (Germain insula 79); Germain's plan places the baths in this block, and the placement follows her plan"},"C10.R8":{"q":"SE","qi":11,"tid":"TIMG.SE.I11","s":"unx"},"C11.R8":{"q":"SE","qi":12,"tid":"TIMG.SE.I12","s":"doc","g":"81"},"C1.R9":{"q":"SW","qi":15,"tid":"TIMG.SW.I15","s":"doc"},"C2.R9":{"q":"SW","qi":14,"tid":"TIMG.SW.I14","s":"doc","g":"83"},"C3.R9":{"q":"SW","qi":13,"tid":"TIMG.SW.I13","s":"doc"},"C4.R9":{"q":"SW","qi":12,"tid":"TIMG.SW.I12"},"C5.R9":{"q":"SW","qi":11,"tid":"TIMG.SW.I11"},"C6.R9":{"q":"SE","qi":13,"tid":"TIMG.SE.I13"},"C7.R9":{"q":"SE","qi":14,"tid":"TIMG.SE.I14","s":"unx"},"C8.R9":{"q":"SE","qi":15,"tid":"TIMG.SE.I15","s":"prob","g":"85"},"C9.R9":{"q":"SE","qi":16,"tid":"TIMG.SE.I16","s":"prob"},"C10.R9":{"q":"SE","qi":17,"tid":"TIMG.SE.I17","s":"prob"},"C11.R9":{"q":"SE","qi":18,"tid":"TIMG.SE.I18","s":"prob"},"C1.R10":{"q":"SW","qi":20,"tid":"TIMG.SW.I20","g":"89","s":"doc"},"C2.R10":{"q":"SW","qi":19,"tid":"TIMG.SW.I19","s":"doc","g":"90"},"C3.R10":{"q":"SW","qi":18,"tid":"TIMG.SW.I18","t":"baths","l":"Small Central\nBaths","n":"Small Central Baths, west of the theatre; Germain's plan labels this block as her insula 91","g":"91"},"C4.R10":{"q":"SW","qi":17,"tid":"TIMG.SW.I17","g":"92","s":"doc"},"C5.R10":{"q":"SW","qi":16,"tid":"TIMG.SW.I16","t":"public","l":"THEATRE\n(stage)","n":"Stage building and western approaches of the theatre"},"C6.R10":{"q":"SE","qi":19,"tid":"TIMG.SE.I19","t":"public","l":"THEATRE","n":"Cavea built into the hillside, south of the Forum"},"C7.R10":{"q":"SE","qi":20,"tid":"TIMG.SE.I20"},"C8.R10":{"q":"SE","qi":21,"tid":"TIMG.SE.I21"},"C9.R10":{"q":"SE","qi":22,"tid":"TIMG.SE.I22"},"C10.R10":{"q":"SE","qi":23,"tid":"TIMG.SE.I23"},"C11.R10":{"q":"SE","qi":24,"tid":"TIMG.SE.I24","s":"unx"},"C1.R11":{"q":"SW","qi":25,"tid":"TIMG.SW.I25","g":"97","s":"doc"},"C2.R11":{"q":"SW","qi":24,"tid":"TIMG.SW.I24","s":"doc"},"C3.R11":{"q":"SW","qi":23,"tid":"TIMG.SW.I23","s":"doc"},"C4.R11":{"q":"SW","qi":22,"tid":"TIMG.SW.I22","s":"doc"},"C5.R11":{"q":"SW","qi":21,"tid":"TIMG.SW.I21","t":"public","l":"THEATRE\n(lower)","n":"Lower southern part of the theatre complex"},"C6.R11":{"q":"SE","qi":25,"tid":"TIMG.SE.I25","t":"public","l":"THEATRE\n(lower)","n":"Lower southern edge of the cavea"},"C7.R11":{"q":"SE","qi":26,"tid":"TIMG.SE.I26"},"C8.R11":{"q":"SE","qi":27,"tid":"TIMG.SE.I27","s":"pos"},"C9.R11":{"q":"SE","qi":28,"tid":"TIMG.SE.I28"},"C10.R11":{"q":"SE","qi":29,"tid":"TIMG.SE.I29","s":"prob"},"C11.R11":{"q":"SE","qi":30,"tid":"TIMG.SE.I30","s":"prob"},"C1.R12":{"q":"SW","qi":30,"tid":"TIMG.SW.I30","s":"doc"},"C2.R12":{"q":"SW","qi":29,"tid":"TIMG.SW.I29","s":"doc"},"C3.R12":{"q":"SW","qi":28,"tid":"TIMG.SW.I28","s":"doc"},"C4.R12":{"q":"SW","qi":27,"tid":"TIMG.SW.I27","s":"doc"},"C5.R12":{"q":"SW","qi":26,"tid":"TIMG.SW.I26"},"C6.R12":{"q":"SE","qi":31,"tid":"TIMG.SE.I31"},"C7.R12":{"q":"SE","qi":32,"tid":"TIMG.SE.I32"},"C8.R12":{"q":"SE","qi":33,"tid":"TIMG.SE.I33","s":"unx"},"C9.R12":{"q":"SE","qi":34,"tid":"TIMG.SE.I34","s":"unx"},"C10.R12":{"q":"SE","qi":35,"tid":"TIMG.SE.I35","s":"prob"},"C11.R12":{"q":"SE","qi":36,"tid":"TIMG.SE.I36","s":"prob","g":"102"}};
+const CONC = {"TIMG.NW.I30":{"b11":"R1.P1"},"TIMG.NW.I29":{"b11":"R1.P2"},"TIMG.NW.I28":{"b11":"R1.P3"},"TIMG.NW.I27":{"b11":"R1.P4"},"TIMG.NW.I26":{"b11":"R1.P5"},"TIMG.NW.I25":{"b11":"R2.P1"},"TIMG.NW.I24":{"b11":"R2.P2"},"TIMG.NW.I23":{"b11":"R2.P3"},"TIMG.NW.I22":{"b11":"R2.P4"},"TIMG.NW.I21":{"b11":"R2.P5"},"TIMG.NW.I20":{"b11":"R3.P1"},"TIMG.NW.I19":{"b11":"R3.P2"},"TIMG.NW.I18":{"b11":"R3.P3"},"TIMG.NW.I17":{"b11":"R3.P4","g":"26","gn":"26","rb":"1"},"TIMG.NW.I16":{"b11":"R3.P5"},"TIMG.NW.I15":{"b11":"R4.P1"},"TIMG.NW.I14":{"b11":"R4.P2"},"TIMG.NW.I13":{"b11":"R4.P3"},"TIMG.NW.I12":{"b11":"R4.P4"},"TIMG.NW.I11":{"b11":"R4.P5"},"TIMG.NW.I10":{"b11":"R5.P1"},"TIMG.NE.I32":{"b11":"R1"},"TIMG.NE.I25":{"b11":"R2.P1"},"TIMG.NE.I26":{"b11":"R2.P2"},"TIMG.NE.I20":{"b11":"R3"},"TIMG.NE.I13":{"b11":"R4.P1"},"TIMG.NE.I14":{"b11":"R4.P2"},"TIMG.NE.I15":{"b11":"R4.P3"},"TIMG.NE.I8":{"b11":"R5.P2"},"TIMG.NE.I9":{"b11":"R5.P3"},"TIMG.NE.I1":{"b11":"R6.P1","g":"61"},"TIMG.NE.I2":{"b11":"R6.P2","g":"62"},"TIMG.NE.I3":{"b11":"R6.P3"},"TIMG.NE.I4":{"b11":"R6.P4","g":"64"},"TIMG.SE.I5":{"g":"73"},"TIMG.SE.I6":{},"TIMG.SE.I12":{"g":"81"},"TIMG.E-SW.I1":{"rb":"9"},"TIMG.E-SW.I5":{"rb":"8"},"TIMG.E-SW.I2":{"rb":"7"},"TIMG.E-NW.I20":{"rb":"11"},"TIMG.E-NW.I18":{},"TIMG.E-NW.I19":{"rb":"10"},"TIMG.E-SW.I14":{"rb":"12"},"TIMG.E-SW.I3":{},"TIMG.E-SW.I4":{},"TIMG.NW.I6":{"g":"49"},"TIMG.SW.I5":{"g":"67-75","rb":"2"},"TIMG.SE.I2":{"g":"70","rb":"3"}};
+const COLS = [1,2,3,4,5,6,7,8,9,10,11];
+const ROWS = [1,2,3,4,5,6,7,8,9,10,11,12];
+const COL_STREETS = ["W. Blvd →","4th Cardo W","3rd Cardo W","2nd Cardo W\n(Byz. Bas. / Arc Tri.)","1st Cardo W\n(Forum / Museum path)","CARDO\nMAXIMUS","1st Cardo E\n(Curie path)","2nd Cardo E","3rd Cardo E","4th Cardo E","5th Cardo E","← E. Blvd"];
+const ROW_STREETS = ["N. Boulevard","5th Dec N","4th Dec N","3rd Dec N","2nd Dec N","1st Dec N","DEC. MAXIMUS","1st Dec S","2nd Dec S","3rd Dec S","4th Dec S","5th Dec S","S. Boulevard"];
+
+const byTid = {};
+HOUSES.forEach(h => { if (h.grid_id && h.grid_id.indexOf("TIMG.UNK") !== 0) { const k = h.grid_id.replace(/\.H\d+$/, ""); (byTid[k] = byTid[k] || []).push(h); } });
+const UNK = HOUSES.filter(h => h.grid_id.indexOf("TIMG.UNK") === 0);
+
+let selected = null;
+function cid(c, r) { return "C" + c + ".R" + r; }
+function esc(s) { return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function typePrefix(t) { if (t === "house" || t === "probable") return "H"; if (t === "baths") return "B"; if (t === "public") return "P"; return ""; }
+function tierType(s) { return s === "doc" ? "house" : s === "prob" ? "probable" : s === "pos" ? "unknown" : s === "unx" ? "unexcavated" : "none"; }
+const TIER_LABELS = { doc: "Documented house(s)", prob: "Probable house(s)", pos: "Possible house" };
+function houseLabel(h) {
+  let n = h.name_en.replace(/\s*\(La [^)]*\)/, "").replace(/^House of the /,"").replace(/^House of /,"").replace(/^House (?=(NW|NE|SW|SE) Quarter)/,"");
+  n = n.replace(/, (North|South)-(East|West) Quarter/, "").replace(/, Tenth and Last of the 1911 Sequence$/, ", Tenth (1911)").replace(/ of the 1911 Sequence$/, " (1911)");
+  if (n.length > 30) { const cut = n.slice(0, 29); const sp = cut.lastIndexOf(" "); n = (sp > 14 ? cut.slice(0, sp) : cut).replace(/[,;:]$/, "") + "\u2026"; }
+  return n;
+}
+
+function makeCell(coord, e) {
+  const d = e || {};
+  const houses = d.tid ? (byTid[d.tid] || []) : [];
+  const t = d.t || tierType(d.s);
+  const isSample = houses.some(h => h.sample);
+  let anMark = "";
+  const stage = ["interpreted", "drawn"].filter(s => houses.some(h => h.analysis_status === s))[0];
+  if (stage) anMark = `<div class="an-mark"><span class="an-pill an-${stage}">${AN_LABELS[stage]}</span></div>`;
+  const cls = "cell " + (t === "none" ? "" : t) + (isSample ? " sample" : "") + (selected === coord ? " selected" : "");
+  const gTag = d.g ? `<div class="germain">G:${d.g}</div>` : "";
+  const qClass = d.q ? d.q.toLowerCase() : "";
+  const qTag = d.q ? `<div class="quad-tag ${qClass}">${d.q}</div>` : "";
+  const prefix = typePrefix(t);
+  const iLabel = d.qi ? `<div class="tid">${prefix ? prefix + " " : ""}I${d.qi}</div>` : "";
+  let label = (t === "house" || t === "probable") ? houses.map(houseLabel).map(esc).join("<br>") : t === "unexcavated" ? "unexcavated" : esc(d.l || "");
+  if (!d.t && t === "unknown" && houses.length) label = `<span class="dual-house">${houses.map(houseLabel).map(esc).join("<br>")}</span>`;
+  if (d.t && houses.length) label = esc(d.l || "") + `<br><span class="dual-house">${houses.map(houseLabel).map(esc).join("<br>")}</span>`;
+  const tick = isSample ? `<div class="sample-tick">&#10003;</div>` : "";
+  return `<div class="${cls}" onclick="selectBlock('${coord}')">${gTag}${qTag}${iLabel}<div class="label">${label}</div>${tick}${anMark}<div class="coord-sub">${coord}</div></div>`;
+}
+
+function renderMain() {
+  const cellW = 90, cmW = 8, labelW = 90, westCols = 5, eastCols = 6;
+  let html = `<div class="grid-inner">`;
+  html += `<div class="quad-header-row" style="margin-left:${labelW}px">`;
+  html += `<div style="width:${westCols*cellW}px;text-align:center"><span class="quad-label nw">NW Quadrant (I1 to I30)</span></div>`;
+  html += `<div class="cm-spacer cm-solid" style="align-self:stretch"></div>`;
+  html += `<div style="width:${eastCols*cellW}px;text-align:center"><span class="quad-label ne">NE Quadrant (I1 to I36)</span></div>`;
+  html += `</div>`;
+  html += `<div class="col-headers">`;
+  COLS.forEach(c => {
+    if (c === 6) html += `<div class="cm-spacer cm-solid" style="height:auto"></div>`;
+    html += `<div class="col-header"><span class="letter">C${c}</span><div class="street">${COL_STREETS[c-1]}</div></div>`;
+  });
+  html += `</div>`;
+  ROWS.forEach(r => {
+    if (r === 7) {
+      html += `<div class="dm-bar" style="margin-left:${labelW}px;width:${(westCols+eastCols)*cellW + cmW}px">DECUMANUS MAXIMUS (Arch of Trajan west, E. Gate east)</div>`;
+      html += `<div class="quad-header-row" style="margin-left:${labelW}px">`;
+      html += `<div style="width:${westCols*cellW}px;text-align:center"><span class="quad-label sw">SW Quadrant (I1 to I30)</span></div>`;
+      html += `<div class="cm-spacer cm-dash" style="align-self:stretch"></div>`;
+      html += `<div style="width:${eastCols*cellW}px;text-align:center"><span class="quad-label se">SE Quadrant (I1 to I36)</span></div>`;
+      html += `</div>`;
+    }
+    const cmClass = r <= 6 ? "cm-solid" : "cm-dash";
+    html += `<div class="grid-row">`;
+    html += `<div class="row-label"><span class="num">R${r}</span><div class="street">${ROW_STREETS[r-1]}<br>${ROW_STREETS[r]}</div></div>`;
+    COLS.forEach(c => {
+      if (c === 6) html += `<div class="cm-spacer ${cmClass}" style="align-self:stretch"></div>`;
+      const coord = cid(c, r);
+      html += makeCell(coord, NB[coord]);
+    });
+    html += `</div>`;
+  });
+  html += `<div class="cm-note" style="margin-left:${labelW}px"><div style="width:${westCols*cellW}px;text-align:center;border-right:3px dashed #1565C0;padding-right:4px">\u2190 West of CM axis (C1\u2013C5)</div><div style="width:${eastCols*cellW + cmW}px;text-align:center;padding-left:4px">East of CM axis (C6\u2013C11) \u2192</div></div>`;
+  html += `<div style="margin-left:${labelW}px;font-size:8px;color:#1565C0;margin-top:3px"><strong>Solid line</strong> = physical Cardo Maximus (north of DM). <strong>Dashed line</strong> = projected axis (CM interrupted by Forum south of DM).</div>`;
+  html += `</div>`;
+  document.getElementById("view-main").innerHTML = `<div class="grid-wrap">${html}</div>`;
+}
+
+function houseCard(h, viewId) {
+  const cls = "fab-card" + (selected === h.grid_id ? " selected" : "");
+  const conc = CONC[h.grid_id] || {};
+  const bits = [];
+  if (conc.b11) bits.push("Ballu 1911: " + conc.b11);
+  if (conc.rb) bits.push("Rebuffat #" + conc.rb);
+  if (conc.g) bits.push("Germain " + conc.g);
+  return `<div class="${cls}" onclick="selectTid('${h.grid_id}','${viewId}')">
+    <div class="fid">${esc(h.grid_id)}${h.sample ? " &#10003;" : ""}</div>
+    <div class="fname">${esc(h.name_en)}</div>
+    <div class="fdetail"><em>${esc(h.name_fr)}</em></div>
+    <div class="fdetail">${esc(h.type_class)}${h.area_m2 ? " \u00b7 \u2248" + h.area_m2 + " m\u00b2" : ""}</div>
+    <div><span class="mapbadge ${esc(h.mapping_confidence)}">Location: ${LOC_LABELS[h.mapping_confidence] || esc(h.mapping_confidence)}</span> <span class="anbadge an-${esc(h.analysis_status)}">Analysis: ${AN_LABELS[h.analysis_status] || esc(h.analysis_status)}</span></div>
+    <div class="ftid">${bits.join(" \u00b7 ")}</div>
+  </div>`;
+}
+
+function renderQuadrant(q, elId, title, sub, empty) {
+  const items = HOUSES.filter(h => h.quadrant === q).sort((a,b) => {
+    const n = g => parseInt((g.grid_id.match(/\.I(\d+)/) || [0,0])[1], 10);
+    return n(a) - n(b);
+  });
+  let html = `<div class="section-title">${title}</div><p class="section-sub">${sub} ${items.length === 0 ? "No house has yet been placed in this quarter." : items.length + (items.length === 1 ? " house" : " houses") + " in the database."}</p>`;
+  if (items.length === 0 && empty) html += `<p class="section-sub">${empty}</p>`;
+  html += `<div class="fab-grid">`;
+  items.forEach(h => { html += houseCard(h, elId.replace("view-","")); });
+  html += `</div>`;
+  document.getElementById(elId).innerHTML = html;
+}
+
+function renderUnk() {
+  let html = `<div class="section-title">Unlocated Houses</div>
+  <p class="section-sub">Houses recorded in the sources but not yet securely placed on the grid. ${UNK.length} houses in the database.</p><div class="fab-grid">`;
+  UNK.forEach(h => { html += houseCard(h, "unk"); });
+  html += `</div>`;
+  document.getElementById("view-unk").innerHTML = html;
+}
+
+function detailForHouses(tid, houses, cellG, cell) {
+  let html = `<div class="detail"><h3>${esc(tid)}</h3>`;
+  if (cell && cell.t && cell.l) {
+    html += `<p class="note-text" style="color:#E65100"><strong>${esc(cell.l.replace(/\n/g, " "))}.</strong> ${esc((cell.n || "The georeferenced city plan places a public monument across this block").replace(/\.$/, ""))}. The catalog also records a house on this block; its record is below.</p>`;
+  }
+  houses.forEach(h => {
+    html += `<h4>${esc(h.name_en)}${h.name_fr ? ` <span class="fr">(${esc(h.name_fr)})</span>` : ""}</h4>`;
+    let rows = "";
+    const add = (lbl, val) => { if (val) rows += `<div class="lbl">${lbl}:</div><div>${val}</div>`; };
+    add("Type", esc(h.type_class) + (h.building_type && h.building_type !== h.type_class ? ` <span style="color:#888">(${esc(h.building_type.length > 90 ? h.building_type.slice(0,88) + "\u2026" : h.building_type)})</span>` : ""));
+    add("Location", LOC_LABELS[h.mapping_confidence] || esc(h.mapping_confidence));
+    add("Analysis", AN_LABELS[h.analysis_status] || esc(h.analysis_status));
+    add("Area", esc(h.area_raw ? (h.area_raw.length > 70 ? h.area_raw.slice(0,68) + "\u2026" : h.area_raw) : ""));
+    add("First published by", esc(h.first_published_by));
+    add("Alternate names", esc(h.alternate_names));
+    const conc = CONC[h.grid_id] || {};
+    add("Germain 1969 #", esc(conc.g || conc.gn || cellG || ""));
+    add("Ballu 1911", esc(conc.b11 || ""));
+    add("Rebuffat catalog #", esc(conc.rb || ""));
+    if (h.sample && h.key_references) add("Key references", esc(h.key_references));
+    html += `<div class="detail-grid">${rows}</div>`;
+    if (h.sample && h.notes) html += `<p class="note-text">${h.notes_html || esc(h.notes)}</p>`;
+    if (!h.sample) html += `<p class="note-text" style="font-style:italic;color:#A65D40">Index entry only; see the catalog card.</p>`;
+    html += `<a class="cat-link" href="/houses/catalog/#${encodeURIComponent(h.grid_id)}" target="_top">View this house in the catalog \u2192</a>`;
+  });
+  html += `</div>`;
+  return html;
+}
+
+function showDetailForCoord(coord) {
+  const d = NB[coord];
+  const panel = document.getElementById("detail-panel");
+  if (!d) { panel.innerHTML = ""; return; }
+  const houses = byTid[d.tid] || [];
+  if (houses.length) { panel.innerHTML = detailForHouses(d.tid, houses, d.g, d); return; }
+  let rows = "";
+  const add = (lbl, val) => { if (val) rows += `<div class="lbl">${lbl}:</div><div>${val}</div>`; };
+  add("Insula ID", esc(d.tid));
+  add("Grid Coordinate", coord);
+  add("Quadrant", esc(d.q));
+  add("Insula #", d.qi ? "I" + d.qi : "");
+  const t = d.t || tierType(d.s);
+  add("Type", t === "none" ? "No house record for this block" : t === "unexcavated" ? "Unexcavated block, with no house record" : t === "unknown" ? "Possible house" : t === "probable" ? "Probable house(s)" : esc(t.charAt(0).toUpperCase() + t.slice(1)) + " (" + typePrefix(t) + ")");
+  add("Feature", esc((d.l || "").replace(/\n/g, " ")));
+  add("Germain 1969 #", esc(d.g));
+  add("Notes", esc(d.n));
+  document.getElementById("detail-panel").innerHTML = `<div class="detail"><h3>${esc(d.tid || coord)}</h3><div class="detail-grid">${rows}</div></div>`;
+}
+
+function selectBlock(coord) {
+  selected = selected === coord ? null : coord;
+  renderAll();
+  if (selected) showDetailForCoord(coord); else document.getElementById("detail-panel").innerHTML = "";
+}
+
+function selectTid(tid, viewId) {
+  selected = selected === tid ? null : tid;
+  renderAll();
+  if (selected) {
+    const houses = HOUSES.filter(h => h.grid_id === tid);
+    document.getElementById("detail-panel").innerHTML = detailForHouses(tid, houses, null);
+  } else {
+    document.getElementById("detail-panel").innerHTML = "";
+  }
+}
+
+function renderBanner() {
+  const drawn = HOUSES.filter(h => ["drawn","interpreted"].indexOf(h.analysis_status) !== -1).length;
+  const interp = HOUSES.filter(h => ["interpreted"].indexOf(h.analysis_status) !== -1).length;
+  document.getElementById("stats-banner").innerHTML =
+    `The project database records <strong>more than a hundred houses</strong>. Most of them stand inside the Trajanic walls and are marked on the intramural grid, some stand outside the walls and are listed under the extramural tabs above, and the ones I can't yet place securely are gathered under Unlocated. ` +
+    `<strong>${drawn}</strong> houses have been redrawn in the GIS as graded vector geometry, and <strong>${interp}</strong> of them analysed room by room; look for the <span class="an-pill">drawn</span> and <span class="an-pill an-interpreted">interpreted</span> tags.` +
+    `<span class="pointer">If a house is not on the grid, look in the E-NW, E-SE and E-SW tabs above, or under Unlocated.</span>`;
+}
+
+function renderAll() {
+  renderMain();
+  renderQuadrant("E-NW", "view-enw", "Extramural NW Quarter (E-NW)", "Houses beyond the walls to the NW, in the quarter of the Filadelfes Baths and the Great Northern Baths, and on the ground north of the Capitol.");
+  renderQuadrant("E-NE", "view-ene", "Extramural NE Quarter (E-NE)", "Houses NE of the Trajanic walls.", "Ballu's 1911 description lists the blocks of the north-east suburb, and its houses will be added here.");
+  renderQuadrant("E-SE", "view-ese", "Extramural SE Quarter (E-SE)", "Houses SE of the Trajanic walls.");
+  renderQuadrant("E-SW", "view-esw", "Extramural SW Quarter (E-SW)", "Houses SW of the Trajanic walls, from the quarter by the Lambaesis gate, out on the road west of the Arch of Trajan, round the Capitol, and south of the city by the Southern Baths. The Sertius market stands just west of the Arch of Trajan, with the Byzantine fort further south.");
+  renderUnk();
+}
+
+function showView(v, btn) {
+  selected = null;
+  document.getElementById("detail-panel").innerHTML = "";
+  ["main","enw","ene","ese","esw","unk"].forEach(x => {
+    document.getElementById("view-" + x).style.display = x === v ? "block" : "none";
+  });
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  btn.classList.add("active");
+  renderAll();
+}
+
+function selectFromHash() {
+  const raw = decodeURIComponent((location.hash || "").slice(1));
+  if (!raw) return;
+  const h = HOUSES.filter(x => x.grid_id === raw)[0];
+  if (!h) return;
+  const tabs = document.querySelectorAll(".tab");
+  const q = raw.split(".")[1] || "";
+  if (["NW","NE","SW","SE"].indexOf(q) !== -1) {
+    const base = raw.replace(/\.H\d+$/, "");
+    const coord = Object.keys(NB).filter(c => NB[c].tid === base)[0];
+    showView("main", tabs[0]);
+    if (coord) selectBlock(coord);
+  } else {
+    const viewMap = { "E-NW": ["enw", 1], "E-NE": ["ene", 2], "E-SE": ["ese", 3], "E-SW": ["esw", 4], "UNK": ["unk", 5] };
+    const m = viewMap[q] || ["unk", 5];
+    showView(m[0], tabs[m[1]]);
+    selectTid(raw, m[0]);
+  }
+  if (selected) document.getElementById("detail-panel").scrollIntoView();
+}
+
+renderBanner();
+renderAll();
+selectFromHash();
+window.addEventListener("hashchange", selectFromHash);
+</script>
+</body>
+</html>

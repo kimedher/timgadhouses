@@ -1,0 +1,25 @@
+---
+layout: default
+---
+
+<article class="post">
+  <div class="container">
+    <header class="page-header fade-in">
+      <h1>{{ page.title }}</h1>
+      <p class="meta">
+        {{ page.date | date: "%b %-d, %Y" }}
+        {% if page.reading_time %} · {{ page.reading_time }} min read{% endif %}
+        {% if page.categories %} · {{ page.categories | join: ', ' }}{% endif %}
+      </p>
+    </header>
+
+    <div class="post-content fade-in">
+      {{ content }}
+    </div>
+
+    <aside class="citation-block">
+      <strong>Cite this post</strong>
+      <code>Edher, Kim. {{ page.date | date: '%Y' }}. "{{ page.title }}." <em>Houses of Roman Timgad</em>. {{ page.url | absolute_url }}.</code>
+    </aside>
+  </div>
+</article>

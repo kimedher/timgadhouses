@@ -1,0 +1,24 @@
+---
+layout: default
+---
+
+<article class="page">
+  <div class="container">
+    <header class="page-header fade-in">
+      <h1>{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
+      {% if page.last_updated_from_posts %}<p class="meta">Last updated {{ site.posts.first.date | date: "%b %-d, %Y" }}</p>{% elsif page.last_updated %}<p class="meta">Last updated {{ page.last_updated | date: "%b %-d, %Y" }}</p>{% endif %}
+    </header>
+
+    <div class="page-content">
+      {{ content }}
+    </div>
+
+    {% if page.show_citation %}
+    <aside class="citation-block">
+      <strong>Cite this page</strong>
+      <code>Edher, Kim. {{ site.time | date: '%Y' }}. "{{ page.title }}." <em>Houses of Roman Timgad</em>. {{ page.url | absolute_url }}.</code>
+    </aside>
+    {% endif %}
+  </div>
+</article>

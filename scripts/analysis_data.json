@@ -1,0 +1,716 @@
+{
+ "TIMG.SE.I2": {
+  "round": 2,
+  "spaces": 17,
+  "spaces_note": "12 rooms, 1 court, 4 porticoes",
+  "entrances": 1,
+  "depth_max": 5,
+  "mean_depth": 3.24,
+  "rings": 4,
+  "summary": "A single street door from the *Decumanus* leads into a vestibule, and two doors either side of a pier lead on into a ten-column court with porticoes on all four sides, where the *tablinum* opens onto the south portico by three bays between two *alae*, as Ballu and the 1905 plan describe it. On the drawing, that gives seventeen spaces reached from one entrance, four circulation rings through the porticoes, a maximum depth of five and a mean depth of 3.24, with the *tablinum* and the *alae* the deepest spaces in the house and the pier keeping the *tablinum* out of view from the street door. The court is square, with a well and planters rather than the semicircular atrium of the later plans, and no room opens directly onto the street, which points to a single household without shops along the frontage, though the street wall there is restored and a shop door could have been lost.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.SE.I2/fig1_plan_spaces_v2.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.SE.I2/fig2_jgraph_street_v2.png",
+    "caption": "Access graph from the street; dashed lines are probable doorways"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.SE.I2/fig4_depth_plan_v2.png",
+    "caption": "Depth of each space from the street"
+   }
+  ]
+ },
+ "TIMG.E-SW.I1": {
+  "round": 2,
+  "spaces": 57,
+  "spaces_note": "48 rooms, 2 courts, 6 porticoes, 1 street portico",
+  "entrances": 15,
+  "depth_max": 4,
+  "mean_depth": 2.23,
+  "rings": 25,
+  "summary": "Entered from the Cardo through a portico of seven columns on the drawing (Ballu gives eight) and a columned hall, the house runs on one axis across a twelve-column court to an open *tablinum*, with a second, deeper court and its *oecus* to the west and rows of street rooms on the other three sides. With the doors that Ballu's plate, the 1905 plan and Germain's plan draw, the house has fifty-seven spaces, fifteen street doors on four streets and twenty-five circulation rings, so no single room controls the way in. Ballu counted eight shops without communication with the house and four communicating with it (1903: 88), and on the drawing the shops on the Cardo open only onto the street or the portico, while three entrances on the *voie des Thermes* (the street of the baths) lead inward, two of them to the long corridor of the western court. The *tablinum* and the *oecus* sit among the least integrated spaces, which is where Fisher (2023) expects reception rooms to sit.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I1/fig1_plan_spaces_v2.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I1/fig2_jgraph_street_v2.png",
+    "caption": "Access graph from the street; dashed lines are probable doorways, dotted lines uncertain ones"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I1/fig4_depth_plan_v2.png",
+    "caption": "Depth of each space from the street"
+   }
+  ]
+ },
+ "TIMG.E-SW.I5": {
+  "round": 2,
+  "spaces": 63,
+  "spaces_note": "56 rooms, 1 court, 4 porticoes, the Cardo street portico and the strip east of the house; 60 reached, three rooms beside the north strip have no door drawn",
+  "entrances": 12,
+  "depth_max": 9,
+  "mean_depth": 3.42,
+  "rings": 17,
+  "summary": "A colonnaded portico on the Cardo fronts five double-depth shops, but the house itself is entered from the *voie des Thermes* (the street of the baths), through a vestibule and porter's lodge into a long room the record gives as 30 m long and 7.30 m wide that opens through three bays into a hall with a big-cube mosaic, and only beyond the hall lies the court with its twenty-two columns, its late basin and its balustrades, with rooms on hypocausts north of the hall and the room of the hermaphrodite mosaic off the west portico. The drawing, checked against Ballu 1903, the 1905 plan and Germain 1969, has sixty-three spaces, sixty of them reached, twelve street doors and seventeen rings, with a maximum depth of nine and a mean depth of 3.42. From the main door a visitor reached the court in five steps, by walking the length of the long room past the hall, but the secondary entrance that Ballu describes at the east end of the same street led up the strip east of the house and through a passage and two small rooms to the north portico in the same number of steps, all through probable doors, so the main entrance was not the only way to the court. The shops open onto the portico and nowhere else, the north-west mosaic room and the corner unit have their own street doors and no way into the house, and the row of rooms along the north street, which only Ballu draws, is carried as uncertain and never joins the house.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I5/fig1_plan_spaces_v2.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I5/fig2_jgraph_street_v2.png",
+    "caption": "Access graph from the street; dashed lines are probable doorways, dotted lines uncertain ones"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I5/fig4_depth_plan_v2.png",
+    "caption": "Depth of each space from the street"
+   }
+  ]
+ },
+ "TIMG.E-SW.I2": {
+  "round": 2,
+  "spaces": 48,
+  "spaces_note": "39 rooms, the great court with five portico spaces, the peristyle garden with two porticoes; all reached",
+  "entrances": 14,
+  "depth_max": 4,
+  "mean_depth": 1.92,
+  "rings": 26,
+  "summary": "Behind an eight-bay portico on the Decumanus a cart door 3.26 m wide, with a smaller door beside it for people, opens into a square paved vestibule and through a second large door onto a great court whose colonnades were closed by stone slabs, with a walk raised 1.50 m along its south side, paved in green-veined marble and red breccia, and behind it a hall that had a fine mosaic and onyx on its lower walls. The redrawn plan, traced from Christofle's plan of 1930 and checked against Ballu's of 1911, gives forty-eight spaces, fourteen street doors and twenty-six rings, with a maximum depth of four and a mean depth of 1.92. Inside the house the only way from the great court to the second court, Christofle's *peristylium* with its basin and the Medusa mosaic in a semicircular room at its corner, runs through that hall, while the rooms round the second court have street doors of their own on two sides, so the warehouse Ballu described and the villa Christofle described meet at a single room.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I2/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I2/fig2_jgraph_street.png",
+    "caption": "Access graph from the street; dashed lines are probable doorways, dotted lines uncertain ones"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I2/fig4_depth_plan.png",
+    "caption": "Depth of each space from the street"
+   }
+  ]
+ },
+ "TIMG.SW.I5": {
+  "round": 2,
+  "spaces": 30,
+  "spaces_note": "26 rooms, the court and its three porticoes; 29 reached, one small west room has no door on the plan",
+  "entrances": 10,
+  "depth_max": 5,
+  "mean_depth": 2.79,
+  "rings": 14,
+  "summary": "The House of the Pool (*Maison de la Piscina*) joins two blocks of the grid across a street that was built over, with a destroyed front range on the Decumanus, a strip of rooms on the line of the old street and a peristyle block at the back, where a blue granite basin with nine columns stands in a court with porticoes on three sides and an *oecus* with a three-bay front and the acanthus mosaic (Germain no. 44) closes the axis. On the drawing the house has thirty spaces, ten street doors on three streets and fourteen rings, and the east portico is the most integrated space in the house, while the *oecus* sits deep, open to the court on one side only, with a side door into a small lobby that links it to the south portico and the corner rooms.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.SW.I5/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.SW.I5/fig2_jgraph_street_v2.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.SW.I5/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.E-NW.I18": {
+  "round": 2,
+  "spaces": 53,
+  "spaces_note": "46 rooms, strips and parts of rooms, the atrium with its two porticoes, the paved court and three street spaces; 52 reached, one space inside the outline of the baths has no door on the plan",
+  "entrances": 3,
+  "depth_max": 6,
+  "mean_depth": 3.65,
+  "rings": 16,
+  "summary": "The Large House Discovered in 1916 North of the Capitol (*Grande maison découverte en 1916 au Nord du Capitole*) runs about a hundred metres along a street north of the Capitol, with private baths at the north end, two rooms cleared in 1925 with a concrete basin, the house of 1916 with its 40 m corridor, atrium and *oecus*, and at the south an apsed hall that Ballu first took for a chapel. On the drawing it has fifty-three spaces, sixteen rings, a maximum depth of six and a mean depth of 3.65, and its three entrances, all on the one street, lead to the atrium, the paved court and the baths, with the long corridor joining the three parts, though almost every door is known only from Ballu's plan.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.E-NW.I18/fig1_plan_spaces_v2.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-NW.I18/fig2_jgraph_street_v3.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-NW.I18/fig4_depth_plan_v2.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I28": {
+  "round": 2,
+  "spaces": 16,
+  "spaces_note": "Amraoui's rooms 1 to 16, one space each, all reached",
+  "entrances": 11,
+  "depth_max": 3,
+  "mean_depth": 1.63,
+  "rings": 3,
+  "summary": "Ballu cleared this whole block in 1911, the seventh of that year in the north-east quarter, and Amraoui planned it as her *insula* 20, about 21 by 20.5 m, with a small *fullonica* in the north-west corner whose work room holds a well and two tubs. On the drawing the block has sixteen rooms and no court, eleven street doors on all four streets, three rings, a maximum depth of three and a mean depth of 1.63, and it falls into six units with no door from one to another, the workshop sharing its unit with the house through a single door while keeping its own door on the street.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I28/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I28/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I28/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I27": {
+  "round": 2,
+  "spaces": 17,
+  "spaces_note": "all reached; Amraoui's rooms 1 to 16, with room 6 cut in two",
+  "entrances": 9,
+  "depth_max": 3,
+  "mean_depth": 1.71,
+  "rings": 3,
+  "summary": "Amraoui drew this block as her *insula* 19, about 21.2 by 20.7 m, the ninth house Ballu cleared in the north-east quarter in 1911, with a *fullonica* of two rooms in the north-east corner, three terracotta tubs set in stone compartments and a well. On the drawing it has seventeen spaces and no court, nine street doors on all four streets, three rings, a maximum depth of three and a mean depth of 1.71, and it falls into five units that never connect inside, the fullery's four rooms opening onto the north and east streets, with a cart door on the east street, and the west unit gathered round a well in room 6.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I27/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I27/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I27/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I21": {
+  "round": 2,
+  "spaces": 15,
+  "spaces_note": "Amraoui's rooms 1 to 14, with room 12 as two, and no court; all reached",
+  "entrances": 6,
+  "depth_max": 7,
+  "mean_depth": 3.0,
+  "rings": 1,
+  "summary": "The block is Amraoui's *insula* 30, about 20.9 by 21.1 m, in the quarter cleared between 1908 and 1913, holding what she calls the largest *fullonica* in Timgad, three rooms in the north-east corner with eleven stone compartments, ten of them for tubs, and a well, worked from three openings on the north street and shut off from the rest of the block. On the drawing the block has fifteen spaces and no court, six street doors on the west and north streets, one ring, a maximum depth of seven and a mean depth of 3.00, and no door joins its four units, so the dwelling is nine spaces strung out from one door on the west street, most of them in a chain, with its last room seven doors in, while room 3, with a well, is either a room off the house's street room or open to the street, as Amraoui draws it.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I21/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I21/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I21/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.E-NW.I20": {
+  "round": 2,
+  "spaces": 66,
+  "spaces_note": "62 drawn and 4 rooms and yards Ballu draws open on the north, counted without a drawn outline; the atrium court with four walks and the peristyle court with three; all reached",
+  "entrances": 13,
+  "depth_max": 10,
+  "mean_depth": 3.44,
+  "rings": 13,
+  "summary": "Ballu cleared this two-part villa outside the city wall in the early 1920s and gives its area as 2,464 m² (Ballu 1923a: 47), with an atrium and a peristyle and the *tablinum* between them, a row of five shops on the south street, each on its own, and a private bath suite in the north-east corner. On the drawing it has 66 spaces with 13 rings, a maximum depth of 10 and a mean depth of 3.44, and a visitor coming in by the secondary entrance reached the atrium court in four steps where the main entrance took five, while the baths lie behind one narrow passage in the atrium's north-east corner, so the *laconicum*, the last room of the baths, is ten steps from the street. The peristyle is only two steps from outside through the threshold in its west wall, and five if the south front was the only way in.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.E-NW.I20/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-NW.I20/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-NW.I20/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NW.I17": {
+  "round": 2,
+  "spaces": 16,
+  "spaces_note": "all reached; the atrium court with its east portico, the tablinum and the central corridor are cut apart on their colonnade lines",
+  "entrances": 2,
+  "depth_max": 5,
+  "mean_depth": 2.94,
+  "rings": 3,
+  "summary": "Corfidius Crementius, *flamen perpetuus*, rebuilt this block of about 21 by 20 m in the north-west quarter, and his inscription was found in the atrium (Ballu 1911a: 73-74). The entrance is on the south, with latrines and a stair beside it, and behind it runs a paved corridor that Ballu says served every room, with two rooms of stored grain, one of them with four stone troughs, and a small atrium with one portico and a *tablinum* at the back. On the drawing the house has 16 spaces with 3 rings, a maximum depth of 5 and a mean depth of 2.94, and the corridor is its hub, two steps from the street with eight links, ahead of the atrium, while the court is three steps in and the *tablinum* four. Courtois's and Wilson's city plans also give the troughs room a door onto the *cardo*, which neither Ballu's plan nor the ground supports, so I've drawn it as uncertain.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I17/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I17/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I17/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.E-SW.I14": {
+  "round": 2,
+  "spaces": 15,
+  "spaces_note": "14 reached, since the room north of 192 has no door on the sketch; the court and its four porticoes and the hall's two parts are cut apart on their colonnade lines",
+  "entrances": 3,
+  "depth_max": 5,
+  "mean_depth": 2.93,
+  "rings": 3,
+  "summary": "This house sits inside the Donatist episcopal quarter west of the Capitol, between the cathedral's east wall and the chapel, and takes its name from the Donatist bishop Optatus, whose name is in the mosaic inscription of the room off the west portico, *haec iubente sacerdote Dei Op[tato ...]* (made at the order of Optatus, priest of God) in Albertini's restoration (Germain 1969: 122, 126-127). The only plan is a fragment of Meunier's unpublished 1938 sketch, and on the drawing the house is a full peristyle of four colonnades round a court of about 10 by 10 m, with a hall north of the court, the mosaic rooms on the west and a passage along the east side entered at the north-east corner from the complex's corridor, 15 spaces (14 reached) with 3 rings, a maximum depth of 5 and a mean depth of 2.93. That east passage, one step in, is the hub of the house, the court is three steps from the corner, or two if Meunier's uncertain south opening was real, and the three mosaic floors are the deepest decorated rooms, the west portico three steps in, the inscription room four and the star-mosaic room beyond it five. The sketch can't tell us where the house's real door was or what Meunier drew east and south of the fragment.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I14/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I14/fig2_jgraph_street.png",
+    "caption": "Access graph from outside the house"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.E-SW.I14/fig4_depth_plan.png",
+    "caption": "Depth from outside the house"
+   }
+  ],
+  "entrances_label": "entrances from outside the house, none on a street"
+ },
+ "TIMG.NE.I29": {
+  "round": 2,
+  "spaces": 17,
+  "spaces_note": "all reached, through eight uncertain street doors",
+  "entrances": 8,
+  "depth_max": 6,
+  "mean_depth": 2.35,
+  "rings": 1,
+  "summary": "This was the fifth house Ballu cleared in the north-east quarter in 1911, a block of about 22 by 21 m over its outer faces on the drawing, between the fourth and fifth *decumani* (east-west streets), and he found it split into two equal halves by a party wall, with a paved room, a well, three terracotta vats for dyeing and two basins in the north half's row on the fifth *decumanus*, and in the south half a large hall, a paved room with a well, two basins and four fulling vats, and a vast storeroom, so that, he says, there were two dyers in the house (Ballu 1912: 493). Apart from the city plans there is no plan of the house, and Ballu says only that the street row opened onto the fifth *decumanus*. On the drawing it has 17 spaces, all reached by eight uncertain doors on all four streets, 18 links, 1 ring, a maximum depth of 6 and a mean depth of 2.35, but most of the doors are guesses where the ground shows a break or a mark, and with only the city plans' gaps and Ballu's street row just the five street rooms are reached, while the fullery sits five steps in, behind the north half's rooms.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I29/fig1_plan_spaces_v6.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I29/fig2_jgraph_street_v6.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I29/fig4_depth_plan_v6.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I33": {
+  "round": 2,
+  "spaces": 20,
+  "spaces_note": "all reached; the north-east corner room and the east room of the second row count as two each, either side of their short walls",
+  "entrances": 11,
+  "depth_max": 3,
+  "mean_depth": 1.6,
+  "rings": 5,
+  "summary": "The tenth and last block Ballu cleared in the north-east quarter in 1911 lies between the fifth *decumanus* and the north boulevard, and he says two dyers used it, one on each side of a median wall, with a corner room of basins and terracotta tubs and four shops on the west and south streets in the west part, and in the east part rooms with a well, with three basins and with one basin on the north boulevard, the east street and the south street (Ballu 1912: 494-495). Since no plan of the block has a door, nearly every door on the drawing sits where the walls' shadows break on the ground, which gives 20 spaces, all reached, from 11 street doors, with 25 links, 5 rings, a maximum depth of 3 and a mean depth of 1.60, eleven of the twenty spaces only one step from a street, and the only way between the two dyers' halves is through two doubtful doors in the median wall.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I33/fig1_plan_spaces_v3.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I33/fig2_jgraph_street_v3.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I33/fig4_depth_plan_v3.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NW.I25": {
+  "round": 2,
+  "spaces": 21,
+  "spaces_note": "all reached; the atrium's court and its four walks count as five spaces",
+  "entrances": 8,
+  "depth_max": 4,
+  "mean_depth": 1.9,
+  "rings": 14,
+  "summary": "Ballu cleared this house, the first of the second row of the north-west quarter on the west boulevard and the fourth block of his 1908 season, and found it well preserved, with a vestibule entered from the north in the axis of the building, a paved atrium with porticoes on four sides and a square limestone basin with a fountain, the *tablinum* opening by three bays, a hall in the axis of the wide east portico, and an east part of smaller rooms, several of them opening onto the east street (Ballu 1909: 94-95; 1911a: 67-68). Apart from Courtois's city plan of 1951 nobody drew the house, so the doors on the drawing sit over the black spots and breaks on the walls and Courtois's gaps, which gives 21 spaces, all reached, from 8 street doors, with 35 links, 14 rings, a maximum depth of 4 and a mean depth of 1.90, and puts the entrance, the vestibule's opening and the hall's door on one line down the wide east portico.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I25/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I25/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I25/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I35": {
+  "round": 2,
+  "spaces": 19,
+  "spaces_note": "all reached; four rows of rooms and no court",
+  "entrances": 9,
+  "depth_max": 4,
+  "mean_depth": 1.89,
+  "rings": 5,
+  "summary": "Ballu says two craftsmen lived in this block, the sixth he cleared in the north-east quarter in 1911, one on each side of a north-south wall, with long rooms of 15 by 5 m, a room of 15 m with a well and two large fulling vessels, three rooms on the east street and two east-west rooms along the south with vats and basins (Ballu 1912: 493). Neither a plan nor his text gives a door, and the drawing follows the ground and both city plans in cutting his long rooms into three with two more east-west walls, which gives 19 rooms, all reached, from 9 street doors, with 24 links, 5 rings, a maximum depth of 4 and a mean depth of 1.89, the fullery's well room three steps in from the east street and the two craftsmen's halves meeting only at one doubtful gap in the median wall.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I35/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I35/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I35/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I34": {
+  "round": 2,
+  "spaces": 20,
+  "spaces_note": "all reached; the atrium sits five steps in, through the other half",
+  "entrances": 7,
+  "depth_max": 5,
+  "mean_depth": 2.35,
+  "rings": 3,
+  "summary": "Ballu calls this block, the eighth he cleared in the north-east quarter in 1911, a dyers' house in two equal halves either side of a median wall, one with a fine atrium paved in stone, a big well with a semicircular wall behind it and three basins in front, and two corner rooms with wells and fulling vats, the atrium and fifteen rooms, sixteen spaces in all (Ballu 1912: 494). On the ground the well and the curved wall stand in the west half, where he puts them in the east, so I've followed the ground, and the drawing has 20 spaces, all reached, with 7 street doors on the two side streets and none on the long ones, 23 links, 3 rings, a maximum depth of 5 and a mean depth of 2.35, which leaves the atrium one of the two deepest rooms in the house, five steps in through the other half. Every door on the drawing is my reading of the ground, since no plan and no line of Ballu's gives one.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I34/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I34/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I34/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I23": {
+  "round": 2,
+  "spaces": 17,
+  "spaces_note": "all reached; the room east of the dividing wall and the long east room count as two each",
+  "entrances": 4,
+  "depth_max": 5,
+  "mean_depth": 2.53,
+  "rings": 4,
+  "summary": "Ballu's fine storeroom (*beau magasin*) was the main way into this house, the fourth he cleared in 1911 (Ballu 1912: 492-493), with the middle room behind it the most integrated space in the house, while the room with the fulling vats has its own street door and the shop opens only onto the street. Courtois's and Wilson's city plans give the walls but no doors, so every door on the drawing sits on a break in the walls on the ground, seven of them uncertain, and the house has 17 spaces, all reached, from four street doors on the two *decumani*, with a mean depth of 2.53.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I23/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I23/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I23/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I24": {
+  "round": 2,
+  "spaces": 11,
+  "spaces_note": "all reached; nine rooms and the two atria, where Ballu counts twelve rooms",
+  "entrances": 6,
+  "depth_max": 4,
+  "mean_depth": 2.0,
+  "rings": 6,
+  "summary": "Ballu gives this block only two sentences (1912: 492), and on the drawing, set on Courtois's and Wilson's city plans and the ground, its two atria with wells (*atriums avec puits*) sit at either end of the house, joined only through the middle room, the hub of the house, while the room with the fulling vat (*cuve à foulon*) has its own door onto the boulevard. The house has 11 spaces, all reached, from six street doors into four rooms, with a mean depth of 2.00, though none of those six doors shows clearly enough on the ground to be more than uncertain.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I24/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I24/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I24/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I1": {
+  "round": 2,
+  "spaces": 19,
+  "spaces_note": "17 reached; the south bath room and the room east of it have no way in as drawn",
+  "entrances": 10,
+  "depth_max": 4,
+  "mean_depth": 1.71,
+  "rings": 3,
+  "summary": "Four shops line the Decumanus in front of this house, and on the drawing they open only onto the street, behind the partition wall Ballu describes (1911a: 83-85), while the east entrance leads through the vestibule into the atrium and the north entrance straight into the largest room, which joins the atrium only through the *tablinum*. The small baths in the north-west corner are reached only through the furnace room off the largest room, and of the 19 spaces I've drawn from the ground, with the Cagnat, Courtois and Wilson city plans set on its outer walls, 17 can be reached from the ten street doors, with a mean depth of 1.71, since the south bath room and the room east of it have no way in as drawn.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I1/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I1/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I1/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I4": {
+  "round": 2,
+  "spaces": 25,
+  "spaces_note": "all reached; the room behind the first shops and the corridor west of the court are one room in two convex spaces",
+  "entrances": 9,
+  "depth_max": 4,
+  "mean_depth": 2.2,
+  "rings": 2,
+  "summary": "The five shops on the Decumanus open only onto the street, and the one door a source names, 2 m wide from the north street (Ballu 1927: 25), leads straight into the hall I take for the Byzantine stable. The court, with the highest control in the house, is three steps in from the north and west streets, though its links to the hall and the east strip rest on two doors I've placed by the layout alone, and all 25 spaces on the drawing, where I set Ballu's description (1911a: 86) and the Cagnat, Courtois and Wilson city plans against the ground, are reached from nine street doors, with a mean depth of 2.20.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I4/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I4/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I4/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I8": {
+  "round": 2,
+  "spaces": 17,
+  "spaces_note": "all reached; the vestibule and the atrium with its portico are each two convex spaces",
+  "entrances": 5,
+  "depth_max": 5,
+  "mean_depth": 2.71,
+  "rings": 4,
+  "summary": "Ballu's entrance leads into a vestibule that bends left to the atrium, three steps in, with the portico and the *tablinum* beyond it on one line (Ballu 1905: 86-87), and his second atrium, with its well and its own door on the east street, sits beside the corner room where he found the troughs, one step from the vestibule by his narrow corridor. I drew it from the ground with his order of rooms and the Courtois and Wilson city plans, and all 17 spaces are reached from five street doors, with a mean depth of 2.71.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I8/fig1_plan_spaces_v3.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I8/fig2_jgraph_street_v3.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I8/fig4_depth_plan_v3.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I13": {
+  "round": 2,
+  "spaces": 22,
+  "spaces_note": "all reached; the atrium and its east bay, the north-west corner room either side of its short wall, and the strip along the middle wall are the convex spaces that are not rooms",
+  "entrances": 5,
+  "depth_max": 6,
+  "mean_depth": 3.0,
+  "rings": 3,
+  "summary": "Ballu's entrance on the north street opens straight into the atrium, where the black block of his fountain sits in its east half and his door with a step sits in the south-west corner (Ballu 1905: 87), and from there the whole south part, his six rooms, can only be reached through the west room along the portico, which makes that room the most integrated space in the house, more so than the atrium, and leaves the south-east rooms five and six steps in. On the drawing, with the Courtois and Wilson city plans set on its outer walls, the house has 22 spaces, all reached from five street doors, with a mean depth of 3.00.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I13/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I13/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I13/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I15": {
+  "spaces": 16,
+  "spaces_note": "all reached; the central room as two spaces, its north arm and its south part, and the south-east corner room with the strip south of its short line",
+  "entrances": 5,
+  "depth_max": 6,
+  "mean_depth": 2.44,
+  "rings": 6,
+  "summary": "Ballu's poorly defined room in the centre (1909: 98; 1911a: 82) is what holds this house together, since the whole west side opens off it and it is the most integrated space on the drawing, while the narrow paved strip I take for his atrium opens only into the central room's north arm. The north-west corner room ends up six steps in and the three east rooms each have their own door onto the east street, and on the drawing, which sets Ballu's own plan of the excavations (1911a) on the ground, all 16 spaces are reached from five street doors, every one of them uncertain, with a mean depth of 2.44.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I15/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I15/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I15/fig4_depth_plan.png",
+    "caption": "Depth from the street, all doors as drawn"
+   }
+  ]
+ },
+ "TIMG.NE.I20": {
+  "spaces": 18,
+  "spaces_note": "all reached; the north-east corner room counts as two, either side of its cross wall",
+  "entrances": 8,
+  "depth_max": 4,
+  "mean_depth": 1.89,
+  "rings": 6,
+  "summary": "This house works from its wide paved vestibule on the east street (Ballu 1909: 97), while the atrium Ballu puts at the centre opens only onto that vestibule, a dead end two steps in, and the west rooms and the north-west corner are reached from the north street through the north-west corner room. Checked against his room-by-room description and the city plans, the drawing has 18 spaces, all reached, from eight street doors, four of them his, with a mean depth of 1.89.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I20/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I20/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I20/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I25": {
+  "spaces": 23,
+  "spaces_note": "all reached; the little basilica and its apse count as one space",
+  "entrances": 5,
+  "depth_max": 6,
+  "mean_depth": 2.61,
+  "rings": 4,
+  "summary": "You come in off the Cardo up a short flight of three stairs into the vestibule and straight on into the atrium (Ballu 1905: 87-88; 1911a: 79-80), which the sweating room, the room east of it, most of the narrow strip and the room north of the second south room all open off, while the south-east rooms have their own door on the east street and none into the house, and the little Byzantine basilica takes up the east strip. With Ballu's plan of 1911 as the cross-check, the drawing has 23 spaces, all reached, from five street doors, three of them his, with a mean depth of 2.61.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I25/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I25/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I25/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I32": {
+  "spaces": 17,
+  "spaces_note": "all reached; the court, the room west of it, the big west room and the middle room are joined across rows of column bases",
+  "entrances": 9,
+  "depth_max": 2,
+  "mean_depth": 1.47,
+  "rings": 7,
+  "summary": "Every room in this block is one or two steps from a street, and the 17 spaces on the drawing, reached from nine street doors with a mean depth of 1.47, fall into three groups that never meet. Ballu gives three shops on the boulevard and a back-shop (1911a: 79), and in the middle, where he says the atrium had gone, there is a court with column bases on two sides and a basin against one row, none of it on any plan, while his east part, three rooms on the drawing against his five, is entered only from the east street, through the vestibule he says was built out over it and by the big south-east room's own door, and the south-west room has only its own street door.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I32/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I32/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I32/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I2": {
+  "spaces": 19,
+  "spaces_note": "all reached; the atrium, the tablinum and a strip along the north side of the court's east part are three spaces of one court",
+  "entrances": 7,
+  "depth_max": 3,
+  "mean_depth": 1.84,
+  "rings": 3,
+  "summary": "Ballu's four shops under the portico on the Decumanus Maximus are cut off from the house by his continuous wall (1911a: 85-86), so the house is entered only from the three side streets, by the room I take for the vestibule on the west, by a room in the middle of the north side that opens straight into the atrium, and by a strip on the east, which puts the atrium two steps in from the north and east doors and three from the west. The room I take for the *tablinum* can only be reached from the atrium, to which it lies open along its whole west side, and the drawing, from the ground and four plans that agree on the layout, gives the block 19 spaces, all reached, from seven street doors, with a mean depth of 1.84. The basin sits about two metres west of where the plans put it, with spots at three of its corners that may be the bases of four columns and a tall column or pier still standing north of it, none of which the four plans show.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I2/fig1_plan_spaces_v2.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I2/fig2_jgraph_street_v2.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I2/fig4_depth_plan_v2.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I3": {
+  "spaces": 18,
+  "spaces_note": "all reached; four shops, the four rooms behind them and ten more, two of them made by walls that only the ground shows",
+  "entrances": 10,
+  "depth_max": 3,
+  "mean_depth": 1.61,
+  "rings": 2,
+  "summary": "The four plans that draw this block agree on its layout but make the house about 8 to 9 m shallower than it is on the ground, and on the drawing it has 18 spaces, all reached, from ten street doors, with a mean depth of 1.61. Ballu's four shops on the Decumanus Maximus open only onto the portico (1911a: 86), apart from the second shop's uncertain door into the room behind it, and the house was most likely entered from the north, through the big north-west room and south into the bright paved room I take for the atrium, two steps in. Two rows of upright blocks seem to cut the two rooms east of the long wall in two, each east half with a possible door onto the east street, which makes twelve rooms round the atrium where Ballu counts ten, though no plan has those walls or doors.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I3/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I3/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I3/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NE.I19": {
+  "spaces": 14,
+  "spaces_note": "all reached; the atrium's open court and its two walks behind the columns are three spaces",
+  "entrances": 6,
+  "depth_max": 3,
+  "mean_depth": 1.79,
+  "rings": 4,
+  "summary": "Ballu's wall across the middle divides this house in two (1903: 95-96), with the atrium and its two rows of column bases, the antechamber on the east and two west rooms to the south, and his central room with the rooms round it to the north, and only the central room's door onto the atrium is certain. On the drawing, checked against four plans that draw it room by room, the house has 14 spaces, all reached, from six street doors, with a mean depth of 1.79, and although the portico on the Cardo Maximus, his two piers and five columns, shows as seven shadows out in the street, the west wall behind it has no clear door and every street door but the north-west room's, on the north street, is uncertain, so I can only guess at how people came into this house.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NE.I19/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I19/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NE.I19/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ }
+}

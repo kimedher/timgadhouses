@@ -1,0 +1,32 @@
+title: Houses of Roman Timgad
+tagline: Where work, home, and identity shared walls.
+description: >-
+  An open digital humanities project cataloging over a hundred houses excavated
+  at Roman Timgad, and the lives lived within their walls.
+author: Kim Edher
+email: km2133@student.ubc.ca
+url: "https://timgadhouses.org"
+baseurl: ""
+github_username: kimedher
+lang: en
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .sass-cache
+  - .jekyll-cache
+  - scripts
+
+# Posts live under the Journal section with clean URLs
+permalink: /notes/:title/
