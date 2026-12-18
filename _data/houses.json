@@ -2771,21 +2771,45 @@
    "alternate_names": "Ballu 1903 House 5",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "building_type": "House",
+   "building_type": "House with shops",
    "type_class": "House",
    "confidence": "medium",
    "mapping_confidence": "high",
    "verification_status": "verified",
-   "analysis_status": "pending",
+   "analysis_status": "interpreted",
    "area_raw": "21.10 x 21 m",
    "area_m2": null,
    "first_published_by": "Ballu 1903: 97",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "",
+   "notes": "Ballu lists this as the fifth of the isolated houses, between the same two streets as the fourth on its north and south, with the street of the Forum (voie du Forum) on its east and the street of the Byzantine basilica on its west, 21.10 by 21 m. A wall running north to south divided it into two parts. The western one, 6 m wide, had four rooms that seemed to have been used as shops, one of them divided in two by three openings between columns. The other had an atrium that still kept several of its columns, a rectangular basin, a cistern that had once been vaulted, and eight rooms of various sizes [Ballu 1903: 97].",
    "sample": false,
-   "notes_html": ""
+   "notes_html": "Ballu lists this as the fifth of the isolated houses, between the same two streets as the fourth on its north and south, with the street of the Forum (<em>voie du Forum</em>) on its east and the street of the Byzantine basilica on its west, 21.10 by 21 m. A wall running north to south divided it into two parts. The western one, 6 m wide, had four rooms that seemed to have been used as shops, one of them divided in two by three openings between columns. The other had an <em>atrium</em> that still kept several of its columns, a rectangular basin, a cistern that had once been vaulted, and eight rooms of various sizes [Ballu 1903: 97].",
+   "analysis": {
+    "spaces": 19,
+    "spaces_note": "all reached with every door open; the house itself is 13 of them, with the atrium's court and walks counted separately, and the other six are the strip along the west street and one small room whose only door, the one I doubt most, opens onto it",
+    "entrances": 5,
+    "depth_max": 7,
+    "mean_depth": 3.11,
+    "rings": 2,
+    "summary": "The walls of this house are very clear on the satellite image, and a few of its columns are still standing and throw their own shadows. It's really two things side by side, the way Ballu (1903: 97) describes it, a strip of four rooms on the west street that he thought were shops, and a house around an atrium with columns on three sides. As I've drawn it there's no way from one to the other without going outside. The doors are the hard part, because no plan draws any and Ballu doesn't mention any, so all but one are my reading of the ground, and that one is a guess from the layout. There are two possible ways into the house, one from the north street and one from the Forum street, and they take you through two or three rooms before you reach the atrium, so from the street you could see almost nothing of it. Once you were there it opened onto five of the rooms around it, and one on its north side looks straight down the court. Ballu mentions a cistern that was once vaulted but not where it was. I think it was the long room south of the atrium, because the shadow in there is so much wider than in the rooms beside it that the floor is probably lower.",
+    "figures": [
+     {
+      "src": "/assets/images/houses/TIMG.NW.I7/fig1_plan_spaces.png",
+      "caption": "Convex spaces on the drawing"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I7/fig2_jgraph_street.png",
+      "caption": "Access graph from the street"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I7/fig4_depth_plan.png",
+      "caption": "Depth from the street"
+     }
+    ],
+    "summary_html": "The walls of this house are very clear on the satellite image, and a few of its columns are still standing and throw their own shadows. It's really two things side by side, the way Ballu (1903: 97) describes it, a strip of four rooms on the west street that he thought were shops, and a house around an <em>atrium</em> with columns on three sides. As I've drawn it there's no way from one to the other without going outside. The doors are the hard part, because no plan draws any and Ballu doesn't mention any, so all but one are my reading of the ground, and that one is a guess from the layout. There are two possible ways into the house, one from the north street and one from the Forum street, and they take you through two or three rooms before you reach the <em>atrium</em>, so from the street you could see almost nothing of it. Once you were there it opened onto five of the rooms around it, and one on its north side looks straight down the court. Ballu mentions a cistern that was once vaulted but not where it was. I think it was the long room south of the <em>atrium</em>, because the shadow in there is so much wider than in the rooms beside it that the floor is probably lower."
+   }
   },
   {
    "grid_id": "TIMG.NW.I8",
