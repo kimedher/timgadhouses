@@ -2728,16 +2728,40 @@
    "confidence": "medium",
    "mapping_confidence": "high",
    "verification_status": "partial",
-   "analysis_status": "pending",
-   "area_raw": "20.25 x 21.40 m",
+   "analysis_status": "interpreted",
+   "area_raw": "20.25 x 24.40 m",
    "area_m2": null,
    "first_published_by": "Ballu 1903: 96",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "Ballu lists this as the fourth of the isolated houses, facing the building he called the Schola across the northern Cardo Maximus, between the first and second decumanus, with the street of the Forum (voie du Forum) on its west side. On the Cardo Maximus it had a portico of five columns and two square piers. A wall running east to west divided it into two equal parts, the southern one with an atrium and six rooms, one of which kept a fragment of mosaic paving, and the northern one, which communicated with the southern through three wide doors, with six rooms. The room at the north-west corner held a mosaic that looked ordinary until cleaning on May 7, 1902 revealed Diana at her bath surprised by Actaeon, and Ballu had it moved at once to the museum because of its interest and the richness of its colours [Ballu 1903: 96-97]. Germain gives the room as 6.60 by 5 m, opening through three bays on two columns still in place, and the panel as 2.50 by 2.35 m. The inscription SELIV/S P G at the top of the panel was restored by Cagnat as the mosaicist's signature, Selius p(in)g(ebat) (Selius painted it), though Germain prefers p(in)g(it) (painted it) or p(i)c(tor) (painter) [Germain 1969: 19-22].",
+   "notes": "Ballu lists this as the fourth of the isolated houses, facing the building he called the Schola across the northern Cardo Maximus, between the first and second decumanus, with the street of the Forum (voie du Forum) on its west side. On the Cardo Maximus it had a portico of five columns and two square piers. A wall running east to west divided it into two equal parts, the southern one with an atrium and six rooms, one of which kept a fragment of mosaic paving, and the northern one, which communicated with the southern through three wide doors, with six rooms. The room at the north-west corner held a mosaic that looked ordinary until cleaning on May 7, 1902 revealed Diana at her bath surprised by Actaeon, and Ballu had it moved at once to the museum because of its interest and the richness of its colours [Ballu 1903: 96-97]. Germain gives the room as 6.60 by 5 m, opening through three bays on two columns still in place, and the panel as 2.50 by 2.35 m. The inscription SELIV/S P G at the top of the panel was restored by Cagnat as the mosaicist's signature, Selius p(in)g(ebat) (Selius painted it), though Germain prefers p(in)g(it) (painted it) or p(i)c(tor) (painter) [Germain 1969: 19-22]. Boeswillwald, Cagnat and Ballu add that this panel had been covered with a thin layer of cement, which hid the picture [1905: 292-293].",
    "sample": true,
-   "notes_html": "Ballu lists this as the fourth of the isolated houses, facing the building he called the <em>Schola</em> across the northern <em>Cardo Maximus</em>, between the first and second <em>decumanus</em>, with the street of the Forum (<em>voie du Forum</em>) on its west side. On the <em>Cardo Maximus</em> it had a portico of five columns and two square piers. A wall running east to west divided it into two equal parts, the southern one with an atrium and six rooms, one of which kept a fragment of mosaic paving, and the northern one, which communicated with the southern through three wide doors, with six rooms. The room at the north-west corner held a mosaic that looked ordinary until cleaning on May 7, 1902 revealed Diana at her bath surprised by Actaeon, and Ballu had it moved at once to the museum because of its interest and the richness of its colours [Ballu 1903: 96-97]. Germain gives the room as 6.60 by 5 m, opening through three bays on two columns still in place, and the panel as 2.50 by 2.35 m. The inscription SELIV/S P G at the top of the panel was restored by Cagnat as the mosaicist's signature, <em>Selius p(in)g(ebat)</em> (Selius painted it), though Germain prefers <em>p(in)g(it)</em> (painted it) or <em>p(i)c(tor)</em> (painter) [Germain 1969: 19-22]."
+   "notes_html": "Ballu lists this as the fourth of the isolated houses, facing the building he called the <em>Schola</em> across the northern <em>Cardo Maximus</em>, between the first and second <em>decumanus</em>, with the street of the Forum (<em>voie du Forum</em>) on its west side. On the <em>Cardo Maximus</em> it had a portico of five columns and two square piers. A wall running east to west divided it into two equal parts, the southern one with an atrium and six rooms, one of which kept a fragment of mosaic paving, and the northern one, which communicated with the southern through three wide doors, with six rooms. The room at the north-west corner held a mosaic that looked ordinary until cleaning on May 7, 1902 revealed Diana at her bath surprised by Actaeon, and Ballu had it moved at once to the museum because of its interest and the richness of its colours [Ballu 1903: 96-97]. Germain gives the room as 6.60 by 5 m, opening through three bays on two columns still in place, and the panel as 2.50 by 2.35 m. The inscription SELIV/S P G at the top of the panel was restored by Cagnat as the mosaicist's signature, <em>Selius p(in)g(ebat)</em> (Selius painted it), though Germain prefers <em>p(in)g(it)</em> (painted it) or <em>p(i)c(tor)</em> (painter) [Germain 1969: 19-22]. Boeswillwald, Cagnat and Ballu add that this panel had been covered with a thin layer of cement, which hid the picture [1905: 292-293].",
+   "analysis": {
+    "spaces": 15,
+    "spaces_note": "all reached with every door open; nine of them, the long hall included, make up the main house, the other six off the streets on their own or in pairs",
+    "entrances": 6,
+    "depth_max": 4,
+    "mean_depth": 2.0,
+    "rings": 1,
+    "summary": "This house is very clear on the satellite image, and the rooms are close to the sizes Ballu (1903: 96) and Germain (1969: 19) give. Almost everything in the main part of the house goes through a long hall, about 15 m from end to end, and the room I take for Ballu's atrium is only one of the rooms that open onto it. The north-west room, which had the mosaic of Diana and Actaeon, is open almost all the way across on the side facing the hall, with just two columns, so people in the hall could look right in. The doors are harder. Only the three wide ones Ballu mentions are certain, and the main house has two possible ways in, one from the north street and one from the portico on the Cardo Maximus. I lean to the north one, because it depends on fewer doors I'm unsure of, but I can't be sure of either. Six more rooms along the streets don't seem to connect to the rest, and two of them in the south-west corner could have been a shop with a storeroom, though no source says so.",
+    "figures": [
+     {
+      "src": "/assets/images/houses/TIMG.NW.I6/fig1_plan_spaces.png",
+      "caption": "Convex spaces on the drawing"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I6/fig2_jgraph_street.png",
+      "caption": "Access graph from the street"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I6/fig4_depth_plan.png",
+      "caption": "Depth from the street"
+     }
+    ],
+    "summary_html": "This house is very clear on the satellite image, and the rooms are close to the sizes Ballu (1903: 96) and Germain (1969: 19) give. Almost everything in the main part of the house goes through a long hall, about 15 m from end to end, and the room I take for Ballu's <em>atrium</em> is only one of the rooms that open onto it. The north-west room, which had the mosaic of Diana and Actaeon, is open almost all the way across on the side facing the hall, with just two columns, so people in the hall could look right in. The doors are harder. Only the three wide ones Ballu mentions are certain, and the main house has two possible ways in, one from the north street and one from the portico on the <em>Cardo Maximus</em>. I lean to the north one, because it depends on fewer doors I'm unsure of, but I can't be sure of either. Six more rooms along the streets don't seem to connect to the rest, and two of them in the south-west corner could have been a shop with a storeroom, though no source says so."
+   }
   },
   {
    "grid_id": "TIMG.NW.I7",
