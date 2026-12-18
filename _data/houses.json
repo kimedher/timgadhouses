@@ -2023,21 +2023,45 @@
    "alternate_names": "Ballu 1903 House 8",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "building_type": "House",
+   "building_type": "House with shops",
    "type_class": "House",
    "confidence": "medium",
    "mapping_confidence": "high",
    "verification_status": "partial",
-   "analysis_status": "pending",
-   "area_raw": "29 x 24.20 m",
+   "analysis_status": "interpreted",
+   "area_raw": "29 x 24.30 m",
    "area_m2": null,
    "first_published_by": "Ballu 1903: 98",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "",
+   "notes": "This house stands on the corner of the Cardo Maximus and the Decumanus Maximus and goes back to the Forum street on the west and the first decumanus on the north, 29 by 24.30 m, with a portico of nine bays on the Cardo side and seven on the Decumanus Maximus. Two large shops, each divided in two, stood on the Decumanus Maximus, and the corner one had a cellar. Behind them are a wide corridor in three parts, a second long room with a well and a mosaic floor, seven rooms and a small atrium paved with stone slabs [Ballu 1903: 98].",
    "sample": false,
-   "notes_html": ""
+   "notes_html": "This house stands on the corner of the <em>Cardo Maximus</em> and the <em>Decumanus Maximus</em> and goes back to the Forum street on the west and the first <em>decumanus</em> on the north, 29 by 24.30 m, with a portico of nine bays on the <em>Cardo</em> side and seven on the <em>Decumanus Maximus</em>. Two large shops, each divided in two, stood on the <em>Decumanus Maximus</em>, and the corner one had a cellar. Behind them are a wide corridor in three parts, a second long room with a well and a mosaic floor, seven rooms and a small atrium paved with stone slabs [Ballu 1903: 98].",
+   "analysis": {
+    "spaces": 18,
+    "spaces_note": "all reached with every door open; two shops of two rooms each, a corridor in three parts with a notch at its street end, a long room with a well, a small atrium and eight more rooms",
+    "entrances": 9,
+    "depth_max": 3,
+    "mean_depth": 1.61,
+    "rings": 6,
+    "summary": "The walls of this house on the corner of the two main streets are very clear on the satellite image, and they match Ballu's description (1903: 98) closely, down to the number of bays in the porticoes. The doors are much harder, because Ballu doesn't mention any, so almost all of mine are breaks I can see on the ground, and most of those are uncertain. With every door open all 18 spaces are within three steps of a street. With only the clearer doors, 8 of the 18 can be reached. One is half of the west shop, with its own wide door, and the other seven all depend on one way in from the Forum street, through a small notch and a corridor to a long room with a mosaic floor and a well, and from there to the atrium and three of the rooms to the north. The atrium is only a small paved room, and if the clearer doors are the real ones, people had to cross the long room to get to it.",
+    "figures": [
+     {
+      "src": "/assets/images/houses/TIMG.NW.I1/fig1_plan_spaces.png",
+      "caption": "Convex spaces on the drawing"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I1/fig2_jgraph_street.png",
+      "caption": "Access graph from the street"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I1/fig4_depth_plan.png",
+      "caption": "Depth from the street"
+     }
+    ],
+    "summary_html": "The walls of this house on the corner of the two main streets are very clear on the satellite image, and they match Ballu's description (1903: 98) closely, down to the number of bays in the porticoes. The doors are much harder, because Ballu doesn't mention any, so almost all of mine are breaks I can see on the ground, and most of those are uncertain. With every door open all 18 spaces are within three steps of a street. With only the clearer doors, 8 of the 18 can be reached. One is half of the west shop, with its own wide door, and the other seven all depend on one way in from the Forum street, through a small notch and a corridor to a long room with a mosaic floor and a well, and from there to the <em>atrium</em> and three of the rooms to the north. The <em>atrium</em> is only a small paved room, and if the clearer doors are the real ones, people had to cross the long room to get to it."
+   }
   },
   {
    "grid_id": "TIMG.NW.I10",

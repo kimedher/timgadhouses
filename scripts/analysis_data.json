@@ -712,5 +712,28 @@
     "caption": "Depth from the street"
    }
   ]
+ },
+ "TIMG.NW.I1": {
+  "spaces": 18,
+  "spaces_note": "all reached with every door open; two shops of two rooms each, a corridor in three parts with a notch at its street end, a long room with a well, a small atrium and eight more rooms",
+  "entrances": 9,
+  "depth_max": 3,
+  "mean_depth": 1.61,
+  "rings": 6,
+  "summary": "The walls of this house on the corner of the two main streets are very clear on the satellite image, and they match Ballu's description (1903: 98) closely, down to the number of bays in the porticoes. The doors are much harder, because Ballu doesn't mention any, so almost all of mine are breaks I can see on the ground, and most of those are uncertain. With every door open all 18 spaces are within three steps of a street. With only the clearer doors, 8 of the 18 can be reached. One is half of the west shop, with its own wide door, and the other seven all depend on one way in from the Forum street, through a small notch and a corridor to a long room with a mosaic floor and a well, and from there to the *atrium* and three of the rooms to the north. The *atrium* is only a small paved room, and if the clearer doors are the real ones, people had to cross the long room to get to it.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I1/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I1/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I1/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
  }
 }
