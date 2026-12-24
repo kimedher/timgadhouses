@@ -2824,16 +2824,40 @@
    "confidence": "medium",
    "mapping_confidence": "high",
    "verification_status": "partial",
-   "analysis_status": "pending",
+   "analysis_status": "interpreted",
    "area_raw": "21.20 x 21.25 m",
    "area_m2": null,
-   "first_published_by": "Ballu 1903: 98",
+   "first_published_by": "Ballu 1903: 97-98",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "",
+   "notes": "Ballu lists this as the sixth of the isolated houses, between the second decumanus north and the first decumanus north, the same two streets as the fifth, with the second cardo, the street of the Byzantine basilica, on its east and the third cardo on its west, 21.20 by 21.25 m. A wall running north to south divided it into two parts. The western one had two big rooms, one of 10 by 10.80 m and the other of 9.90 by 10 m, without divisions, or with divisions that had since disappeared. The eastern one had nine rooms, one of them with a hemispherical side [Ballu 1903: 97-98].",
    "sample": false,
-   "notes_html": ""
+   "notes_html": "Ballu lists this as the sixth of the isolated houses, between the second <em>decumanus</em> north and the first <em>decumanus</em> north, the same two streets as the fifth, with the second <em>cardo</em>, the street of the Byzantine basilica, on its east and the third <em>cardo</em> on its west, 21.20 by 21.25 m. A wall running north to south divided it into two parts. The western one had two big rooms, one of 10 by 10.80 m and the other of 9.90 by 10 m, without divisions, or with divisions that had since disappeared. The eastern one had nine rooms, one of them with a hemispherical side [Ballu 1903: 97-98].",
+   "analysis": {
+    "spaces": 18,
+    "spaces_note": "all reached with every door open, but in three groups that only meet on the streets, 11 rooms on the south and east, six in the north-west and the room with the curved wall on its own",
+    "entrances": 7,
+    "depth_max": 6,
+    "mean_depth": 2.33,
+    "rings": 6,
+    "summary": "Ballu (1903: 98) gives this house two big rooms on the west, with no divisions or with divisions that had disappeared, and nine rooms on the east, one of them with a curved side. On the satellite image the west side does have walls dividing it up, some of them really clear, and most of them aren't on any of the published plans. The doors are the hard part. Ballu doesn't mention any, so nearly all of them are my reading of breaks and dark spots on the ground, and most are uncertain. As I've drawn it the rooms fall into three groups that you could only get between by going outside, but that depends on one weak wall in the middle of the house, which is mostly a spill of white stone and isn't on any of the plans. Without it nearly the whole house joins up around that middle part, with a way in from the north street. The biggest room is in the south-west corner, with what looks like a door more than 2 m wide on the street and two smaller rooms behind it, so it could have been a business of some kind, but nobody recorded what it was used for. The room with the curved side is probably the one just east of that big room, on the same street. I can't see the curve on the ground, so its shape comes from two later plans of the city, from 1951 and 2001.",
+    "figures": [
+     {
+      "src": "/assets/images/houses/TIMG.NW.I8/fig1_plan_spaces.png",
+      "caption": "Convex spaces on the drawing"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I8/fig2_jgraph_street.png",
+      "caption": "Access graph from the street"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I8/fig4_depth_plan.png",
+      "caption": "Depth from the street"
+     }
+    ],
+    "summary_html": "Ballu (1903: 98) gives this house two big rooms on the west, with no divisions or with divisions that had disappeared, and nine rooms on the east, one of them with a curved side. On the satellite image the west side does have walls dividing it up, some of them really clear, and most of them aren't on any of the published plans. The doors are the hard part. Ballu doesn't mention any, so nearly all of them are my reading of breaks and dark spots on the ground, and most are uncertain. As I've drawn it the rooms fall into three groups that you could only get between by going outside, but that depends on one weak wall in the middle of the house, which is mostly a spill of white stone and isn't on any of the plans. Without it nearly the whole house joins up around that middle part, with a way in from the north street. The biggest room is in the south-west corner, with what looks like a door more than 2 m wide on the street and two smaller rooms behind it, so it could have been a business of some kind, but nobody recorded what it was used for. The room with the curved side is probably the one just east of that big room, on the same street. I can't see the curve on the ground, so its shape comes from two later plans of the city, from 1951 and 2001."
+   }
   },
   {
    "grid_id": "TIMG.NW.I9",

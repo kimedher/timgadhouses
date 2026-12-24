@@ -781,5 +781,28 @@
     "caption": "Depth from the street"
    }
   ]
+ },
+ "TIMG.NW.I8": {
+  "spaces": 18,
+  "spaces_note": "all reached with every door open, but in three groups that only meet on the streets, 11 rooms on the south and east, six in the north-west and the room with the curved wall on its own",
+  "entrances": 7,
+  "depth_max": 6,
+  "mean_depth": 2.33,
+  "rings": 6,
+  "summary": "Ballu (1903: 98) gives this house two big rooms on the west, with no divisions or with divisions that had disappeared, and nine rooms on the east, one of them with a curved side. On the satellite image the west side does have walls dividing it up, some of them really clear, and most of them aren't on any of the published plans. The doors are the hard part. Ballu doesn't mention any, so nearly all of them are my reading of breaks and dark spots on the ground, and most are uncertain. As I've drawn it the rooms fall into three groups that you could only get between by going outside, but that depends on one weak wall in the middle of the house, which is mostly a spill of white stone and isn't on any of the plans. Without it nearly the whole house joins up around that middle part, with a way in from the north street. The biggest room is in the south-west corner, with what looks like a door more than 2 m wide on the street and two smaller rooms behind it, so it could have been a business of some kind, but nobody recorded what it was used for. The room with the curved side is probably the one just east of that big room, on the same street. I can't see the curve on the ground, so its shape comes from two later plans of the city, from 1951 and 2001.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I8/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I8/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I8/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
  }
 }
