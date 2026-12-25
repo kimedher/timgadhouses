@@ -2337,21 +2337,45 @@
    "alternate_names": "Ballu 1903 House 9",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "building_type": "House",
+   "building_type": "House with shops",
    "type_class": "House",
    "confidence": "medium",
    "mapping_confidence": "high",
    "verification_status": "partial",
-   "analysis_status": "pending",
-   "area_raw": "29 x 20 m",
+   "analysis_status": "interpreted",
+   "area_raw": "29 x 21 m",
    "area_m2": null,
-   "first_published_by": "Ballu 1903: 98",
+   "first_published_by": "Ballu 1903: 98-99",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "",
+   "notes": "Ballu lists this as the ninth house (la neuvième, the ninth), following the one before it on the north side of the Decumanus Maximus, with the Forum street on its east, the second cardo on its west and the first decumanus north behind it, 29 by 21 m. A portico of six bays sheltered four shops, three of them wide open to the street, and the one at the south-east corner had a cellar. The entrance came out onto the Forum street under a small porch on two columns and led into a paved vestibule, and then through three openings between columns into a paved atrium, 5 by 6 m, with a hemispherical fountain and an outlet on its south side. West of the atrium there was another paved room of the same width, 3 m long, and beyond it a room of the same width reached only from the south-west shop. North of a new wall came a first room open onto the vestibule, a paved corridor 2.30 m wide, a fairly large room at the north-east corner divided in two unequal parts by three openings between columns, and eight other rooms [Ballu 1903: 98-99].",
    "sample": false,
-   "notes_html": ""
+   "notes_html": "Ballu lists this as the ninth house (<em>la neuvième</em>, the ninth), following the one before it on the north side of the <em>Decumanus Maximus</em>, with the Forum street on its east, the second <em>cardo</em> on its west and the first <em>decumanus</em> north behind it, 29 by 21 m. A portico of six bays sheltered four shops, three of them wide open to the street, and the one at the south-east corner had a cellar. The entrance came out onto the Forum street under a small porch on two columns and led into a paved vestibule, and then through three openings between columns into a paved <em>atrium</em>, 5 by 6 m, with a hemispherical fountain and an outlet on its south side. West of the <em>atrium</em> there was another paved room of the same width, 3 m long, and beyond it a room of the same width reached only from the south-west shop. North of a new wall came a first room open onto the vestibule, a paved corridor 2.30 m wide, a fairly large room at the north-east corner divided in two unequal parts by three openings between columns, and eight other rooms [Ballu 1903: 98-99].",
+   "analysis": {
+    "spaces": 21,
+    "spaces_note": "21 spaces from 20 rooms, the north-east room counted in two parts either side of its columns, all reached with every door open; the four shops on the great street have no door into the house",
+    "entrances": 10,
+    "depth_max": 3,
+    "mean_depth": 1.67,
+    "rings": 9,
+    "summary": "Ballu (1903: 98-99) walks through this house from the street, and most of the front is still there, the portico, four shops with the three wide doors he mentions and a deep shadow in the fourth that fits his cellar, the porch on the Forum street, the paved vestibule and the two columns into the paved atrium with its fountain. Standing at the front door you'd have seen straight through to the atrium and the room behind it, but the atrium isn't where the house's movement went, since the rooms at the back have doors of their own onto the north street and the long room there is the best connected room in the house. Behind the atrium he only lists the rooms, so most of the doors there are my own reading of the ground, and I have one more room than he counts, from walls that show on the satellite image but aren't on any of the old plans.",
+    "figures": [
+     {
+      "src": "/assets/images/houses/TIMG.NW.I2/fig1_plan_spaces.png",
+      "caption": "Convex spaces on the drawing"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I2/fig2_jgraph_street.png",
+      "caption": "Access graph from the street"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I2/fig4_depth_plan.png",
+      "caption": "Depth from the street"
+     }
+    ],
+    "summary_html": "Ballu (1903: 98-99) walks through this house from the street, and most of the front is still there, the portico, four shops with the three wide doors he mentions and a deep shadow in the fourth that fits his cellar, the porch on the Forum street, the paved vestibule and the two columns into the paved atrium with its fountain. Standing at the front door you'd have seen straight through to the atrium and the room behind it, but the atrium isn't where the house's movement went, since the rooms at the back have doors of their own onto the north street and the long room there is the best connected room in the house. Behind the atrium he only lists the rooms, so most of the doors there are my own reading of the ground, and I have one more room than he counts, from walls that show on the satellite image but aren't on any of the old plans."
+   }
   },
   {
    "grid_id": "TIMG.NW.I20",
