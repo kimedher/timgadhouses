@@ -789,7 +789,7 @@
   "depth_max": 6,
   "mean_depth": 2.33,
   "rings": 6,
-  "summary": "Ballu (1903: 98) gives this house two big rooms on the west, with no divisions or with divisions that had disappeared, and nine rooms on the east, one of them with a curved side. On the satellite image the west side does have walls dividing it up, some of them really clear, and most of them aren't on any of the published plans. The doors are the hard part. Ballu doesn't mention any, so nearly all of them are my reading of breaks and dark spots on the ground, and most are uncertain. As I've drawn it the rooms fall into three groups that you could only get between by going outside, but that depends on one weak wall in the middle of the house, which is mostly a spill of white stone and isn't on any of the plans. Without it nearly the whole house joins up around that middle part, with a way in from the north street. The biggest room is in the south-west corner, with what looks like a door more than 2 m wide on the street and two smaller rooms behind it, so it could have been a business of some kind, but nobody recorded what it was used for. The room with the curved side is probably the one just east of that big room, on the same street. I can't see the curve on the ground, so its shape comes from two later plans of the city, from 1951 and 2001.",
+  "summary": "Ballu (1903: 98) gives this house two big rooms on the west, with no divisions or with divisions that had disappeared, and nine rooms on the east, one of them with a curved side. On the satellite image the west side does have walls dividing it up, some of them really clear, and most of them aren't on any of the published plans. The doors are the hard part. Ballu doesn't mention any, so nearly all of them are my reading of breaks and dark spots on the ground, and most are uncertain. As I've drawn it the rooms fall into three groups that you could only get between by going outside, but that depends on one weak wall in the middle of the house, which is mostly a spill of white stone and isn't on any of the plans. Without it nearly the whole house joins up around that middle part, with a way in from the north street. The biggest room is in the south-west corner, with what looks like a door more than 2 m wide on the street and two smaller rooms behind it, so it could have been a business of some kind, but nobody recorded what it was used for. The room with the curved side is probably the one just east of that big room, on the same street. I can't see the curve on the ground, so its shape comes from later plans of the city, Ballu's own of 1911 first and then the ones of 1951 and 2001 that repeat it.",
   "figures": [
    {
     "src": "/assets/images/houses/TIMG.NW.I8/fig1_plan_spaces.png",
@@ -801,6 +801,29 @@
    },
    {
     "src": "/assets/images/houses/TIMG.NW.I8/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
+ },
+ "TIMG.NW.I9": {
+  "spaces": 19,
+  "spaces_note": "18 of them reached with every door open, in three groups that only meet on the streets, 12 rooms on the west and south-east, four in the north-east and two in the north-west corner; the last one is a little closed space with no door",
+  "entrances": 10,
+  "depth_max": 4,
+  "mean_depth": 1.89,
+  "rings": 6,
+  "summary": "Ballu (1903: 98) counts eleven divisions on the west side of this house, one of them a cellar and one a corridor with a small basin, and eight rooms on the east. The eight on the east are all there on the satellite image, and four of them are so close in size that they look planned as a set. The west side only gets to eleven with some help from the old city plans, and I can't see the cellar or the basin. As I've drawn it the rooms fall into three groups that you could only get between by going out on the street, so this could have been two or three units and not one house. The old plans leave the walls at the north end open, though, and that would join everything up if I'm right about at least one of the two doors I have in the long wall down the middle, but most of the doors are uncertain. Those plans also have nearly every inside wall in the wrong place, by up to 3 m. The mistake starts on Ballu's own plan of 1911, and the plans of 1951 and 2001 repeat it, so the same error was copied for ninety years.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I9/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I9/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I9/fig4_depth_plan.png",
     "caption": "Depth from the street"
    }
   ]
