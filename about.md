@@ -27,7 +27,7 @@ It serves three purposes:
   </div>
 </div>
 
-The full synthesis of the research will appear in the dissertation and, eventually, in a book. This website is designed to share in kind, not everything, but enough to keep the work in conversation as it grows. What gets added here comes out of a few connected pieces of work, a <span class="hl-blue">catalog of over 100 houses</span>, new drawings of the houses one by one with a space syntax analysis of each house once it is drawn, an <span class="hl-blue">open-access database</span> that releases selected excavation data in a standard form, and a <span class="hl-blue">critical reading</span> of the colonial-era reports that most of that data sits inside. The dissertation reads all of this at four scales, the house, the block, the street and the quarter, building up from rooms and doorways to whole quarters of the city.
+The full synthesis of the research will appear in the dissertation and, eventually, in a book. This website is designed to share in kind, not everything, but enough to keep the work in conversation as it grows. What gets added here comes out of a few connected pieces of work, a <span class="hl-blue">catalog of over 100 houses</span>, new drawings of the houses one by one, an <span class="hl-blue">open-access database</span> that releases selected excavation data in a standard form, and a <span class="hl-blue">critical reading</span> of the colonial-era reports that most of that data sits inside. The dissertation reads all of this at four scales, the house, the block, the street and the quarter, building up from rooms and doorways to whole quarters of the city.
 
 ## The argument
 

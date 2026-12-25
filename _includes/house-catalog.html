@@ -46,29 +46,8 @@
 .hc-badge--high { background: var(--teal); color: #fff; }
 .hc-badge--medium { background: var(--baby-blue); color: var(--teal-dark); }
 .hc-badge--low { background: var(--terracotta-soft); color: #7A3F26; }
+.hc-badge--drawn { background: #fff; color: var(--teal-dark); border: 1px solid var(--teal); }
 .hc-badge--pending { background: var(--bg-soft); color: var(--text-muted); border: 1px dashed var(--hairline); }
-.hc-note em, .hc-expand em { font-style: italic; }
-.hc-badge--verified { background: var(--baby-blue-soft); color: var(--teal-dark); border: 1px solid var(--baby-blue-mid); }
-.hc-badge--partial { background: var(--bg-soft); color: var(--text-muted); border: 1px solid var(--hairline); }
-.hc-badge--review { background: var(--bg-soft); color: var(--terracotta-deep); border: 1px solid var(--terracotta-soft); }
-.hc-badge--an-pending { background: var(--bg-soft); color: var(--text-muted); border: 1px solid var(--hairline); }
-.hc-badge--an-drawn { background: #fff; color: var(--teal-dark); border: 1px solid var(--teal); }
-.hc-badge--an-interpreted { background: var(--teal); color: #fff; }
-.hc-badge--an-notdrawable { background: var(--bg-soft); color: var(--text-muted); border: 1px dashed var(--terracotta-soft); }
-.hc-note { font-size: 0.77rem; color: var(--text); margin: 0.15rem 0 0; line-height: 1.55; }
-.hc-pub { font-size: 0.7rem; color: var(--text-muted); margin: 0.3rem 0 0; border-top: 1px solid var(--hairline-soft); padding-top: 0.5rem; }
-.hc-pending { font-size: 0.74rem; font-family: var(--serif); font-style: italic; color: var(--terracotta-deep); margin: 0.15rem 0 0; }
-.hc-badge--full { background: var(--teal-dark); color: #fff; }
-.vstatus-term { color: #83B1C1; /* midpoint of --baby-blue and --baby-blue-deep */ }
-.hc-expand { margin: 0.15rem 0 0; }
-.hc-expand summary { cursor: pointer; list-style: none; }
-.hc-expand summary::-webkit-details-marker { display: none; }
-.hc-expand-label { font-size: 0.7rem; color: var(--text-muted); text-decoration: underline; white-space: nowrap; }
-.hc-expand .hc-less { display: none; }
-.hc-expand[open] .hc-more-word { display: none; }
-.hc-expand[open] .hc-less { display: inline; }
-.hc-expand[open] .hc-expand-preview { display: none; }
-.hc-expand > p { margin: 0.15rem 0 0; }
 .hc-legend {
   background: #fff; border: 1px solid var(--hairline);
   border-radius: var(--radius); padding: 0.55rem 1rem;
@@ -85,15 +64,6 @@
   grid-column: 1 / -1; text-align: center; padding: 3rem 1rem;
   font-family: var(--serif); font-style: italic; color: var(--text-muted); display: none;
 }
-.hc-analysis { margin: 0.4rem 0 0; border-top: 1px solid var(--hairline-soft); padding-top: 0.5rem; }
-.hc-analysis summary { font-size: 0.72rem; font-weight: 600; color: var(--teal-dark); }
-.hc-analysis summary .hc-expand-label { font-weight: 400; margin-left: 0.3rem; }
-.hc-analysis-stats { font-size: 0.7rem; color: var(--text-muted); margin: 0.35rem 0 0; line-height: 1.5; }
-.hc-analysis-stats strong { color: var(--text); font-weight: 600; }
-.hc-figs { display: grid; grid-template-columns: 1fr; gap: 0.6rem; margin: 0.5rem 0 0; }
-.hc-figs figure { margin: 0; }
-.hc-figs img { width: 100%; height: auto; display: block; border: 1px solid var(--hairline); border-radius: 4px; background: #fff; }
-.hc-figs figcaption { font-size: 0.64rem; color: var(--text-muted); margin-top: 0.2rem; line-height: 1.4; }
 .hc-gridlink { font-size: 0.7rem; margin: 0.3rem 0 0; }
 .hc-gridlink a { color: var(--teal); font-weight: 600; text-decoration: none; }
 .hc-gridlink a:hover { text-decoration: underline; }
@@ -120,14 +90,14 @@
     <option value="low">Uncertain</option>
     <option value="pending">Pending review</option>
   </select>
-  <select id="hc-full" aria-label="Filter by record depth">
-    <option value="">Records: all</option>
-    <option value="1">Full records only</option>
+  <select id="hc-status" aria-label="Filter by drawing status">
+    <option value="">Drawing: all</option>
+    <option value="drawn">Drawn</option>
+    <option value="pending">Not yet drawn</option>
   </select>
   <select id="hc-sort" aria-label="Sort houses">
     <option value="name">Sort: name</option>
     <option value="gid">Sort: grid ID</option>
-    <option value="area">Sort: area, where recorded</option>
   </select>
   <input type="search" id="hc-search" placeholder="Search names and identifiers" aria-label="Search houses">
 </div>
@@ -137,11 +107,7 @@
     <li><strong>Grid ID</strong> (e.g. TIMG.NE.I13) is my identifier for each house. It starts with TIMG, then the city quadrant (NE/NW/SE/SW inside the walls, with E- for the quadrants outside them, and UNK for houses not yet placed), then the insula (city block) number. A suffix (.H1, .H2) marks a second house recorded in the same block, or a house beneath or beside a public building, and UNK houses carry a running number (UNK.H9 and so on) until they can be placed.</li>
     <li><strong>Building type</strong>: the structure's classification from the published record. A house is a single dwelling, whether it fills its city block or shares walls with neighbours; a residential block is a whole block holding several dwellings; elite houses are the large residences with colonnaded courts; mixed-use covers buildings where living and working shared one shell.</li>
     <li><strong>Location badge</strong>: how securely the house can be placed on the city grid: certain, probable, or uncertain. Pending review means I have not yet rated the placement, not that it is doubtful.</li>
-    <li><strong>Sources badge</strong>: how much of the record has been checked against the original publications: checked, partly checked, or under review.</li>
-    <li><strong>Analysis badge</strong>: how far my own analysis of the house has progressed, pending (catalogued, awaiting redrawing), drawn (redrawn as measurable vector geometry in my GIS), or interpreted (drawn, then read room by room for movement, light, work, and display). A few entries are marked not drawable, because they are known only from an excavator's reasoning, with nothing of them left on the ground to draw.</li>
-    <li><strong>First published by</strong>: the excavation-era report that first put the building into print. Later scholars who re-read those reports are not listed here. Where I have not yet seen the original report, the card says so and names the earliest source I have consulted.</li>
-    <li><strong>Spatial analysis</strong>: on houses already redrawn and read, a fold-out with the space count, street entrances, depth from the street and circulation rings, a short reading of how the house works, and three figures: the convex spaces on the drawing, the access graph from the street (solid, dashed and dotted lines are certain, probable and uncertain doorways), and the depth of each space from the street.</li>
-    <li><strong>Full record</strong> marks one of the houses with complete notes and references. <strong>References to follow</strong> marks a card whose notes are up but whose references are still to come, and <strong>Full record to follow</strong> an index entry whose write-up is still to come.</li>
+    <li><strong>Drawn</strong>: marks the houses I have already redrawn in my GIS.</li>
   </ul>
 </details>
 <p class="hc-count"><span id="hc-count" aria-live="polite">Showing all houses.</span> <button id="hc-clear" type="button">Clear filters</button></p>
@@ -155,23 +121,16 @@
     data-conf="{{ house.mapping_confidence | escape }}"
     data-name="{{ house.name_en | downcase | escape }}"
     data-gid="{{ house.grid_id | escape }}"
-    data-area="{{ house.area_m2 | default: 0 }}"
-    data-full="{% if house.sample %}1{% else %}0{% endif %}"
-    data-search="{{ house.name | append: ' ' | append: house.alternate_names | append: ' ' | append: house.grid_id | downcase | escape }}">
+    data-status="{{ house.status | escape }}"
+    data-search="{{ house.name_en | append: ' ' | append: house.name_fr | append: ' ' | append: house.grid_id | downcase | escape }}">
     <p class="hc-name">{{ house.name_en | escape }}{% if house.name_fr != "" %} <span class="hc-fr">({{ house.name_fr | escape }})</span>{% endif %}</p>
     <p class="hc-id">{{ house.grid_id | escape }}</p>
-    <p class="hc-meta">{{ house.zone | escape }}{% if house.area_m2 %} &middot; &asymp;{{ house.area_m2 }} m&sup2;{% endif %}</p>
+    <p class="hc-meta">{{ house.zone | escape }}</p>
     <div class="hc-badges">
       <span class="hc-badge hc-badge--type">{{ house.type_class | escape }}</span>
       {% if house.mapping_confidence and house.mapping_confidence != "" %}<span class="hc-badge hc-badge--{{ house.mapping_confidence | escape }}">Location: {% if house.mapping_confidence == "high" %}certain{% elsif house.mapping_confidence == "medium" %}probable{% elsif house.mapping_confidence == "low" %}uncertain{% else %}pending review{% endif %}</span>{% endif %}
-      <span class="hc-badge hc-badge--{{ house.verification_status | escape }}">{% if house.verification_status == "verified" %}Sources: checked{% elsif house.verification_status == "partial" %}Sources: partly checked{% else %}Sources: under review{% endif %}</span>
-      <span class="hc-badge hc-badge--an-{{ house.analysis_status | escape }}">Analysis: {% if house.analysis_status == "notdrawable" %}not drawable{% else %}{{ house.analysis_status | escape }}{% endif %}</span>
-      {% if house.sample %}<span class="hc-badge hc-badge--full">Full record</span>{% endif %}
+      {% if house.status == "drawn" %}<span class="hc-badge hc-badge--drawn">Drawn</span>{% endif %}
     </div>
-    {% if house.notes != "" %}{% if house.notes.size > 180 %}<details class="hc-expand"><summary><span class="hc-note hc-expand-preview">{{ house.notes | truncate: 180 | escape }}</span> <span class="hc-expand-label"><span class="hc-more-word">show more</span><span class="hc-less">show less</span></span></summary><p class="hc-note">{{ house.notes_html }}</p></details>{% else %}<p class="hc-note">{{ house.notes_html }}</p>{% endif %}{% endif %}
-    {% unless house.sample or house.analysis_status == "notdrawable" %}<p class="hc-pending">{% if house.notes != "" %}References to follow.{% else %}Full record to follow.{% endif %}</p>{% endunless %}
-    {% if house.first_published_by != "" %}{% assign fp_lead = house.first_published_by | slice: 0, 3 %}{% if fp_lead == "not" %}{% assign fp_text = "First publication " | append: house.first_published_by %}{% else %}{% assign fp_text = "First published by " | append: house.first_published_by %}{% endif %}{% if house.earliest_source and house.earliest_source != "" %}{% assign fp_text = fp_text | append: ". Earliest source consulted: " | append: house.earliest_source %}{% endif %}{% if fp_text.size > 110 %}<details class="hc-expand hc-pub"><summary><span class="hc-expand-preview">{{ fp_text | truncate: 110 | escape }}</span> <span class="hc-expand-label"><span class="hc-more-word">show more</span><span class="hc-less">show less</span></span></summary><p>{{ fp_text | escape }}</p></details>{% else %}<p class="hc-pub">{{ fp_text | escape }}</p>{% endif %}{% endif %}
-    {% if house.analysis %}<details class="hc-expand hc-analysis"><summary>Spatial analysis <span class="hc-expand-label"><span class="hc-more-word">show</span><span class="hc-less">hide</span></span></summary>{% assign hc_md = house.analysis.mean_depth | append: "" %}{% assign hc_mdp = hc_md | split: "." %}{% if hc_mdp.size == 1 %}{% assign hc_md = hc_md | append: ".00" %}{% elsif hc_mdp[1].size == 1 %}{% assign hc_md = hc_md | append: "0" %}{% endif %}<p class="hc-analysis-stats"><strong>{{ house.analysis.spaces }}</strong> spaces ({% if house.analysis.spaces_note_html %}{{ house.analysis.spaces_note_html }}{% else %}{{ house.analysis.spaces_note | escape }}{% endif %}) &middot; <strong>{{ house.analysis.entrances }}</strong> {% if house.analysis.entrances_label %}{{ house.analysis.entrances_label | escape }}{% else %}street entrance{% if house.analysis.entrances != 1 %}s{% endif %}{% endif %} &middot; depth <strong>{{ house.analysis.depth_max }}</strong>, mean <strong>{{ hc_md }}</strong> &middot; <strong>{{ house.analysis.rings }}</strong> ring{% if house.analysis.rings != 1 %}s{% endif %}</p><p class="hc-note">{{ house.analysis.summary_html }}</p><div class="hc-figs">{% for f in house.analysis.figures %}<figure><a href="{{ f.src }}" target="_blank" rel="noopener"><img src="{{ f.src }}" alt="{{ house.name_en | escape }}: {{ f.caption | escape }}" loading="lazy"></a><figcaption>{{ f.caption | escape }}</figcaption></figure>{% endfor %}</div></details>{% endif %}
     <p class="hc-gridlink"><a href="/grid/viewer.html#{{ house.grid_id | escape }}">View on the insula grid &rarr;</a></p>
   </article>
   {% endfor %}
@@ -188,7 +147,7 @@
     zone: document.getElementById('hc-zone'),
     type: document.getElementById('hc-type'),
     conf: document.getElementById('hc-conf'),
-    full: document.getElementById('hc-full'),
+    status: document.getElementById('hc-status'),
     sort: document.getElementById('hc-sort'),
     search: document.getElementById('hc-search')
   };
@@ -201,14 +160,13 @@
       var ok = (!controls.zone.value || c.dataset.zone === controls.zone.value) &&
                (!controls.type.value || c.dataset.type === controls.type.value) &&
                (!controls.conf.value || c.dataset.conf === controls.conf.value) &&
-               (!controls.full.value || c.dataset.full === controls.full.value) &&
+               (!controls.status.value || c.dataset.status === controls.status.value) &&
                (!q || fold(c.dataset.search).indexOf(q) !== -1);
       c.style.display = ok ? '' : 'none';
       if (ok) shown++;
     });
     var s = controls.sort.value;
     var sorted = cards.slice().sort(function (a, b) {
-      if (s === 'area') return (parseInt(b.dataset.area, 10) || 0) - (parseInt(a.dataset.area, 10) || 0);
       if (s === 'gid') return a.dataset.gid.localeCompare(b.dataset.gid, 'en', { numeric: true });
       return a.dataset.name.localeCompare(b.dataset.name);
     });
@@ -227,7 +185,7 @@
     controls.zone.selectedIndex = 0;
     controls.type.selectedIndex = 0;
     controls.conf.selectedIndex = 0;
-    controls.full.selectedIndex = 0;
+    controls.status.selectedIndex = 0;
     controls.sort.selectedIndex = 0;
     controls.search.value = '';
     apply();
