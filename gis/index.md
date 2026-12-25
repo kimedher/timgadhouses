@@ -3,7 +3,7 @@ layout: page
 title: City Map
 subtitle: The city, digitized block by block.
 permalink: /gis/
-last_updated: 2026-12-17
+last_updated: 2026-12-25
 ---
 
 ## The live map
@@ -24,4 +24,4 @@ I digitize the city block by block over georeferenced satellite imagery, with th
 
 I am drawing the houses with usable excavation records one at a time, following the digitizing steps described in the [methods](/methods/), and each goes onto the map when its drawing is finished; the houses known only from the city plan will come after them.
 
-*Treat anything on this page as in-progress visualization rather than a final research output. Spatial data will be released alongside the database when the digitization phase is complete.*
+*Treat anything on this page as in-progress visualization rather than a final research output. Spatial data will be released alongside the database after the dissertation is defended.*
