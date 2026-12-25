@@ -2747,21 +2747,45 @@
    "alternate_names": "Ballu 1903 House 12",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "building_type": "House",
+   "building_type": "House with shops",
    "type_class": "House",
    "confidence": "medium",
    "mapping_confidence": "high",
    "verification_status": "partial",
-   "analysis_status": "pending",
+   "analysis_status": "interpreted",
    "area_raw": "",
    "area_m2": null,
-   "first_published_by": "Ballu 1903: 100",
+   "first_published_by": "Ballu 1903: 100-101",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "",
+   "notes": "Ballu calls this one la douzième (the twelfth) and says it was made by joining two buildings, since the first decumanus north, 29 m from the great street, was absorbed by constructions linking this block to the one on its other side. It was 25 m wide, but so much had been altered that its length was hard to define. He counts four shops with wide openings onto the portico of the Decumanus Maximus and eleven rooms as far as a wall parallel to the street and 19.55 m from it, two more that took 1.10 m in width and 11 m in length from the boulevard on the west, where a covered passage 5 m wide crossed the street [Ballu 1903: 100], then fourteen rooms beyond the wall and a projection of 1.70 m in two steps onto the fourth cardo west, which gave three small rooms [Ballu 1903: 101]. When he finished clearing the block behind in 1918 he described it as a house of fifteen rooms that had been joined to this one in a late period [Ballu 1919b: 26-27].",
    "sample": false,
-   "notes_html": ""
+   "notes_html": "Ballu calls this one <em>la douzième</em> (the twelfth) and says it was made by joining two buildings, since the first <em>decumanus</em> north, 29 m from the great street, was absorbed by constructions linking this block to the one on its other side. It was 25 m wide, but so much had been altered that its length was hard to define. He counts four shops with wide openings onto the portico of the <em>Decumanus Maximus</em> and eleven rooms as far as a wall parallel to the street and 19.55 m from it, two more that took 1.10 m in width and 11 m in length from the boulevard on the west, where a covered passage 5 m wide crossed the street [Ballu 1903: 100], then fourteen rooms beyond the wall and a projection of 1.70 m in two steps onto the fourth <em>cardo</em> west, which gave three small rooms [Ballu 1903: 101]. When he finished clearing the block behind in 1918 he described it as a house of fifteen rooms that had been joined to this one in a late period [Ballu 1919b: 26-27].",
+   "analysis": {
+    "spaces": 19,
+    "spaces_note": "17 rooms, with the court counted as three spaces, its open part and the walks on two sides; all reached with every door open, and the two shops don't open into the house",
+    "entrances": 7,
+    "depth_max": 5,
+    "mean_depth": 2.47,
+    "rings": 7,
+    "summary": "Ballu (1903: 100-101) saw this house joined to the one behind it, with the first decumanus north built over and rooms pushed out into the side streets, but what stands today is one block with an open street behind it and a court with columns that no source mentions. From the portico you could see across the corner of the court to a room with a pale floor and on into the room behind it, and that pale-floored room is the best-connected space in the house, with six others opening off it. The house also had ways in from the fourth cardo west and from the west boulevard, and the east one is as close to that room as the great street is, while the west one depends on a small door I'm not sure about. Ballu gives no doors inside, so those are my reading of the ground.",
+    "figures": [
+     {
+      "src": "/assets/images/houses/TIMG.NW.I5/fig1_plan_spaces.png",
+      "caption": "Convex spaces on the drawing"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I5/fig2_jgraph_street.png",
+      "caption": "Access graph from the street"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I5/fig4_depth_plan.png",
+      "caption": "Depth from the street"
+     }
+    ],
+    "summary_html": "Ballu (1903: 100-101) saw this house joined to the one behind it, with the first <em>decumanus</em> north built over and rooms pushed out into the side streets, but what stands today is one block with an open street behind it and a court with columns that no source mentions. From the portico you could see across the corner of the court to a room with a pale floor and on into the room behind it, and that pale-floored room is the best-connected space in the house, with six others opening off it. The house also had ways in from the fourth <em>cardo</em> west and from the west boulevard, and the east one is as close to that room as the great street is, while the west one depends on a small door I'm not sure about. Ballu gives no doors inside, so those are my reading of the ground."
+   }
   },
   {
    "grid_id": "TIMG.NW.I6",

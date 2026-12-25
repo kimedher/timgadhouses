@@ -873,5 +873,28 @@
     "caption": "Depth from the street"
    }
   ]
+ },
+ "TIMG.NW.I5": {
+  "spaces": 19,
+  "spaces_note": "17 rooms, with the court counted as three spaces, its open part and the walks on two sides; all reached with every door open, and the two shops don't open into the house",
+  "entrances": 7,
+  "depth_max": 5,
+  "mean_depth": 2.47,
+  "rings": 7,
+  "summary": "Ballu (1903: 100-101) saw this house joined to the one behind it, with the first *decumanus* north built over and rooms pushed out into the side streets, but what stands today is one block with an open street behind it and a court with columns that no source mentions. From the portico you could see across the corner of the court to a room with a pale floor and on into the room behind it, and that pale-floored room is the best-connected space in the house, with six others opening off it. The house also had ways in from the fourth *cardo* west and from the west boulevard, and the east one is as close to that room as the great street is, while the west one depends on a small door I'm not sure about. Ballu gives no doors inside, so those are my reading of the ground.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I5/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I5/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I5/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
  }
 }
