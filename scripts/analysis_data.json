@@ -827,5 +827,28 @@
     "caption": "Depth from the street"
    }
   ]
+ },
+ "TIMG.NW.I2": {
+  "spaces": 21,
+  "spaces_note": "21 spaces from 20 rooms, the north-east room counted in two parts either side of its columns, all reached with every door open; the four shops on the great street have no door into the house",
+  "entrances": 10,
+  "depth_max": 3,
+  "mean_depth": 1.67,
+  "rings": 9,
+  "summary": "Ballu (1903: 98-99) walks through this house from the street, and most of the front is still there, the portico, four shops with the three wide doors he mentions and a deep shadow in the fourth that fits his cellar, the porch on the Forum street, the paved vestibule and the two columns into the paved atrium with its fountain. Standing at the front door you'd have seen straight through to the atrium and the room behind it, but the atrium isn't where the house's movement went, since the rooms at the back have doors of their own onto the north street and the long room there is the best connected room in the house. Behind the atrium he only lists the rooms, so most of the doors there are my own reading of the ground, and I have one more room than he counts, from walls that show on the satellite image but aren't on any of the old plans.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I2/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I2/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I2/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
  }
 }
