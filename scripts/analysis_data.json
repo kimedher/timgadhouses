@@ -896,5 +896,28 @@
     "caption": "Depth from the street"
    }
   ]
+ },
+ "TIMG.NW.I4": {
+  "spaces": 24,
+  "spaces_note": "24 spaces, all reached with every door open, but in eight groups that only meet in the street, with no door through the wall that splits the block in two and each half in pieces too",
+  "entrances": 11,
+  "depth_max": 4,
+  "mean_depth": 1.88,
+  "rings": 3,
+  "summary": "Ballu (1903: 99-100) says this block seems to have been split into two almost equal halves by a wall running north to south, and I can't see a door through it on the ground that I'd trust. The west half has a little court with columns on two sides that nobody recorded, with a wide entrance from the side street and what I think is a way in from the great street up Ballu's three steps and through three doors nearly in a line. The east half is all rooms, with two shops on the portico and most of the rooms along the street on its east side opening straight onto that street. Ballu gives no doors inside, so those are mostly my reading of the ground.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I4/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I4/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I4/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
  }
 }

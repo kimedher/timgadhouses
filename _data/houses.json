@@ -2723,21 +2723,45 @@
    "alternate_names": "Ballu 1903 House 11",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "building_type": "House",
+   "building_type": "House with shops",
    "type_class": "House",
    "confidence": "medium",
    "mapping_confidence": "high",
    "verification_status": "partial",
-   "analysis_status": "pending",
+   "analysis_status": "interpreted",
    "area_raw": "28.90 x 20.90",
    "area_m2": null,
    "first_published_by": "Ballu 1903: 99-100",
    "earliest_source": "",
    "key_references": "",
    "possible_duplicate_of": "",
-   "notes": "",
+   "notes": "Ballu calls this one la onzième (the eleventh), 28.90 by 20.90 m, in the same position as the one before it on the north and south, so the first decumanus north behind and the Decumanus Maximus in front, with the street that continues the southern Cardo Maximus on its east and the fourth cardo on its west. It seemed to have been divided into two almost equal slices by a wall running north to south. On the east there were two shops open onto the portico with a small storeroom in the south-east corner, nine rooms of various kinds, and a room built out onto the third cardo, 3.50 m long and 4.60 m wide, with the sloping paving of the street itself for its floor. On the west there were first three rooms opening under the portico, one of them with a staircase of three steps, then two rooms paved in stone, two with traces of paving, and three other rooms [Ballu 1903: 99-100].",
    "sample": false,
-   "notes_html": ""
+   "notes_html": "Ballu calls this one <em>la onzième</em> (the eleventh), 28.90 by 20.90 m, in the same position as the one before it on the north and south, so the first <em>decumanus</em> north behind and the <em>Decumanus Maximus</em> in front, with the street that continues the southern <em>Cardo Maximus</em> on its east and the fourth <em>cardo</em> on its west. It seemed to have been divided into two almost equal slices by a wall running north to south. On the east there were two shops open onto the portico with a small storeroom in the south-east corner, nine rooms of various kinds, and a room built out onto the third <em>cardo</em>, 3.50 m long and 4.60 m wide, with the sloping paving of the street itself for its floor. On the west there were first three rooms opening under the portico, one of them with a staircase of three steps, then two rooms paved in stone, two with traces of paving, and three other rooms [Ballu 1903: 99-100].",
+   "analysis": {
+    "spaces": 24,
+    "spaces_note": "24 spaces, all reached with every door open, but in eight groups that only meet in the street, with no door through the wall that splits the block in two and each half in pieces too",
+    "entrances": 11,
+    "depth_max": 4,
+    "mean_depth": 1.88,
+    "rings": 3,
+    "summary": "Ballu (1903: 99-100) says this block seems to have been split into two almost equal halves by a wall running north to south, and I can't see a door through it on the ground that I'd trust. The west half has a little court with columns on two sides that nobody recorded, with a wide entrance from the side street and what I think is a way in from the great street up Ballu's three steps and through three doors nearly in a line. The east half is all rooms, with two shops on the portico and most of the rooms along the street on its east side opening straight onto that street. Ballu gives no doors inside, so those are mostly my reading of the ground.",
+    "figures": [
+     {
+      "src": "/assets/images/houses/TIMG.NW.I4/fig1_plan_spaces.png",
+      "caption": "Convex spaces on the drawing"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I4/fig2_jgraph_street.png",
+      "caption": "Access graph from the street"
+     },
+     {
+      "src": "/assets/images/houses/TIMG.NW.I4/fig4_depth_plan.png",
+      "caption": "Depth from the street"
+     }
+    ],
+    "summary_html": "Ballu (1903: 99-100) says this block seems to have been split into two almost equal halves by a wall running north to south, and I can't see a door through it on the ground that I'd trust. The west half has a little court with columns on two sides that nobody recorded, with a wide entrance from the side street and what I think is a way in from the great street up Ballu's three steps and through three doors nearly in a line. The east half is all rooms, with two shops on the portico and most of the rooms along the street on its east side opening straight onto that street. Ballu gives no doors inside, so those are mostly my reading of the ground."
+   }
   },
   {
    "grid_id": "TIMG.NW.I5",
