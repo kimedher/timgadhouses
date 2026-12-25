@@ -850,5 +850,28 @@
     "caption": "Depth from the street"
    }
   ]
+ },
+ "TIMG.NW.I3": {
+  "spaces": 18,
+  "spaces_note": "18 rooms, all reached with every door open; as drawn the second shop is cut off from the house by a wall the old plans draw and the ground doesn't show",
+  "entrances": 9,
+  "depth_max": 4,
+  "mean_depth": 1.78,
+  "rings": 7,
+  "summary": "Ballu (1903: 99) counts seven portico bays, four shops, two vestibules, a staircase and eleven other rooms, and every one of them can still be counted on the ground. You come in off the street of the Byzantine basilica into a big paved vestibule with the stair to the upper floor on your left, so the way up came before the rest of the house, and the vestibule is the best-connected room in the house. The front half follows the same pattern as the house next door, with the portico, four shops and a side entrance between two columns, while the back is a plain grid of rooms, with the last row opening onto the north street. Ballu gives no doors inside, so those are my reading of the ground.",
+  "figures": [
+   {
+    "src": "/assets/images/houses/TIMG.NW.I3/fig1_plan_spaces.png",
+    "caption": "Convex spaces on the drawing"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I3/fig2_jgraph_street.png",
+    "caption": "Access graph from the street"
+   },
+   {
+    "src": "/assets/images/houses/TIMG.NW.I3/fig4_depth_plan.png",
+    "caption": "Depth from the street"
+   }
+  ]
  }
 }
