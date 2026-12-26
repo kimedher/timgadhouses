@@ -612,14 +612,14 @@
   },
   {
    "grid_id": "TIMG.NW.I10",
-   "name_en": "New House NW Quarter Row 5 Position 1",
-   "name_fr": "Maison nouvelle nord-ouest quartier, 5e rangée, position 1",
+   "name_en": "House NW Quarter Row 5 Position 1",
+   "name_fr": "Maison nord-ouest quartier, 5e rangée, position 1",
    "quadrant": "NW",
    "zone": "Intramural NW",
    "type_class": "Residential block",
-   "mapping_confidence": "medium",
-   "status": "pending",
-   "summary": "Ballu concluded that three families shared this block, with a party wall down the middle, two dwellings on one side and a larger one with a cellar and shops on the other."
+   "mapping_confidence": "high",
+   "status": "drawn",
+   "summary": "Ballu finished digging this block years after he'd started on it. He found rooms of different sizes and a wall dividing the house down the middle, which made him think two families could have lived here at first, and he expected an <em>atrium</em> in the centre but there was no visible trace of it. Later on the street beside it was taken over, and the house was joined to the one on the <em>Decumanus Maximus</em> to make one very large building."
   },
   {
    "grid_id": "TIMG.NW.I11",
