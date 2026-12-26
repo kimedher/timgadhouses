@@ -13,7 +13,7 @@ last_updated: 2026-12-25
 
 The catalog below lists every house in the project database, more than a hundred of them, from the peristyle houses that made it into the guidebooks to buildings known only from a line in an excavation report. Each entry carries the identifier it holds in the [interactive grid](/grid/), so a record here can be traced to its block in the city.
 
-This is an index, so each card is kept short on purpose, with the house's name, its place in the city, its building type, how securely I can place it on the grid, and whether I've redrawn it yet. The fuller records and my readings of the houses are part of the dissertation and will follow once it's defended, and I share pieces of the work along the way in the [Journal](/notes/).
+Each card gives the house's name, its place in the city, its building type, how securely I can place it on the grid, and whether I've redrawn it yet, and many of them also have a few sentences on what the house was like. The summaries come from the excavation reports and my own reading of the houses, and I've kept them short on purpose, since the full analysis is part of the dissertation and will follow once it's defended. I share more of the work along the way in the [Journal](/notes/).
 
 Filter by location within the city, by building type, by location confidence, or by whether the house has been drawn. The search box covers names and identifiers.
 

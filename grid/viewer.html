@@ -303,6 +303,7 @@ function detailForHouses(tid, houses, cellG, cell) {
     add("Ballu 1911", esc(conc.b11 || ""));
     add("Rebuffat catalog #", esc(conc.rb || ""));
     html += `<div class="detail-grid">${rows}</div>`;
+    if (h.summary) html += `<p class="note-text">${h.summary}</p>`;
     html += `<a class="cat-link" href="/houses/catalog/#${encodeURIComponent(h.grid_id)}" target="_top">View this house in the catalog \u2192</a>`;
   });
   html += `</div>`;
