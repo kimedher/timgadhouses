@@ -678,8 +678,8 @@
   },
   {
    "grid_id": "TIMG.NW.I16",
-   "name_en": "Atrium House NW Quarter Row 3 Position 5",
-   "name_fr": "Maison à atrium nord-ouest quartier, 3e rangée, position 5",
+   "name_en": "House NW Quarter Row 3 Position 5",
+   "name_fr": "Maison nord-ouest quartier, 3e rangée, position 5",
    "quadrant": "NW",
    "zone": "Intramural NW",
    "type_class": "House",
