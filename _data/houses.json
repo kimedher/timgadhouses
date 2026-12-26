@@ -683,9 +683,9 @@
    "quadrant": "NW",
    "zone": "Intramural NW",
    "type_class": "House",
-   "mapping_confidence": "medium",
-   "status": "pending",
-   "summary": "A house on the <em>cardo</em> whose entrance still had its door jambs and stone lintel in place when Ballu cleared it. The <em>tablinum</em> lay across the court from the way in."
+   "mapping_confidence": "high",
+   "status": "drawn",
+   "summary": "A house on the <em>cardo</em> with a small court and four columns. When Ballu cleared it, the door between its two front rooms still had its jambs and stone lintel, and one of the rooms off the court had a mosaic in six colours."
   },
   {
    "grid_id": "TIMG.NW.I17",
