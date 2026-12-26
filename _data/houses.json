@@ -673,8 +673,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "pending",
-   "summary": "Only the south half of this house is still readable, with an entrance between two large corner rooms leading in to a central room with a paved atrium beside it. After the house fell into ruin, Christian graves were dug among its walls."
+   "status": "drawn",
+   "summary": "The south half of this house is better preserved than the north, with an entrance between large corner rooms leading in to a central room with a paved <em>atrium</em> beside it. Brick tombs of the Christian period were found here too, without any grave goods."
   },
   {
    "grid_id": "TIMG.NW.I16",
