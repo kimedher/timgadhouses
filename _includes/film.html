@@ -1,8 +1,9 @@
 <figure class="image-panel image-panel--wide film-panel">
   <div class="film-frame">
-    <video controls playsinline preload="none" width="1920" height="1080"
+    <video controls playsinline preload="metadata" width="1920" height="1080"
            poster="{{ '/assets/video/' | append: include.name | append: '-poster.jpg' | relative_url }}"
            aria-label="{{ include.label }}">
+      <source src="{{ '/assets/video/' | append: include.name | append: '-small.mp4' | relative_url }}" type="video/mp4" media="(max-width: 900px)">
       <source src="{{ '/assets/video/' | append: include.name | append: '.mp4' | relative_url }}" type="video/mp4">
     </video>
     <button type="button" class="film-play" aria-label="Play film" hidden>
@@ -24,9 +25,17 @@ document.querySelectorAll('.film-frame').forEach(function (frame) {
   video.controls = false;
   play.hidden = false;
   play.addEventListener('click', function () {
-    play.hidden = true;
+    if (play.classList.contains('is-loading')) return;
+    play.classList.add('is-loading');
+    play.setAttribute('aria-label', 'Film is loading');
+    var ready = function () {
+      play.hidden = true;
+      play.classList.remove('is-loading');
+      play.setAttribute('aria-label', 'Play film');
+    };
+    video.addEventListener('playing', ready, { once: true });
     var started = video.play();
-    if (started && started.catch) started.catch(function () { video.controls = true; });
+    if (started && started.catch) started.catch(function () { ready(); video.controls = true; });
     video.focus({ preventScroll: true });
     setTimeout(function () {
       ['pointermove', 'pointerdown', 'keydown'].forEach(function (type) {

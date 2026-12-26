@@ -163,6 +163,9 @@ Timgad has been dug, drawn and written about for about 150 years, first under Fr
   border-radius: 999px;
   padding: 0.4rem;
 }
+@media (max-width: 640px) {
+  .timeline-filter { border-radius: 16px; }
+}
 
 .tf-chip {
   font-family: var(--sans);
