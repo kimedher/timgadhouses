@@ -660,9 +660,9 @@
    "name_fr": "Maison nord-ouest quartier, 4e rangée, position 2",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "type_class": "Residential block",
+   "type_class": "House",
    "mapping_confidence": "high",
-   "status": "pending",
+   "status": "drawn",
    "summary": "A densely divided block with two paved courts, each with its own basin, both on the same side of the building. Ballu found the pairing unusual, and two families may have divided the block between them."
   },
   {
@@ -682,7 +682,7 @@
    "name_fr": "Maison à atrium nord-ouest quartier, 3e rangée, position 5",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "type_class": "Residential block",
+   "type_class": "House",
    "mapping_confidence": "medium",
    "status": "pending",
    "summary": "A house on the <em>cardo</em> whose entrance still had its door jambs and stone lintel in place when Ballu cleared it. The <em>tablinum</em> lay across the court from the way in."
