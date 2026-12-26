@@ -47,6 +47,8 @@
 .hc-badge--medium { background: var(--baby-blue); color: var(--teal-dark); }
 .hc-badge--low { background: var(--terracotta-soft); color: #7A3F26; }
 .hc-badge--drawn { background: #fff; color: var(--teal-dark); border: 1px solid var(--teal); }
+.hc-note { font-size: 0.78rem; color: var(--text); margin: 0.35rem 0 0; line-height: 1.6; }
+.hc-note em { font-style: italic; }
 .hc-badge--pending { background: var(--bg-soft); color: var(--text-muted); border: 1px dashed var(--hairline); }
 .hc-legend {
   background: #fff; border: 1px solid var(--hairline);
@@ -64,7 +66,7 @@
   grid-column: 1 / -1; text-align: center; padding: 3rem 1rem;
   font-family: var(--serif); font-style: italic; color: var(--text-muted); display: none;
 }
-.hc-gridlink { font-size: 0.7rem; margin: 0.3rem 0 0; }
+.hc-gridlink { font-size: 0.7rem; margin: auto 0 0; padding-top: 0.3rem; }
 .hc-gridlink a { color: var(--teal); font-weight: 600; text-decoration: none; }
 .hc-gridlink a:hover { text-decoration: underline; }
 .hc-card--target { border-color: var(--baby-blue-deep); box-shadow: 0 0 0 2px var(--baby-blue-soft); }
@@ -131,6 +133,7 @@
       {% if house.mapping_confidence and house.mapping_confidence != "" %}<span class="hc-badge hc-badge--{{ house.mapping_confidence | escape }}">Location: {% if house.mapping_confidence == "high" %}certain{% elsif house.mapping_confidence == "medium" %}probable{% elsif house.mapping_confidence == "low" %}uncertain{% else %}pending review{% endif %}</span>{% endif %}
       {% if house.status == "drawn" %}<span class="hc-badge hc-badge--drawn">Drawn</span>{% endif %}
     </div>
+    {% if house.summary %}<p class="hc-note">{{ house.summary }}</p>{% endif %}
     <p class="hc-gridlink"><a href="/grid/viewer.html#{{ house.grid_id | escape }}">View on the insula grid &rarr;</a></p>
   </article>
   {% endfor %}

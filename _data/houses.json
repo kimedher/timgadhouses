@@ -8,7 +8,8 @@
    "zone": "Extramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A vast building stretching along a street north of the Capitol, with three courts, its own private baths and a long corridor down one side, where river gods looked up from the mosaic floors. Ballu cleared it as a house in 1916, but Germain doubted that one family ever lived in a place this size and thought it might have had a collective use. It's a building that makes you ask what counts as a house in the first place."
   },
   {
    "grid_id": "TIMG.E-NW.I19",
@@ -18,7 +19,8 @@
    "zone": "Extramural NW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A small house with a fully paved atrium, where eight sandstone columns were still standing when Christofle found it. At the centre was a basin cut in steps so that the overflow fell as a little cascade, a lovely bit of sound and movement to have at the heart of such a modest home."
   },
   {
    "grid_id": "TIMG.E-NW.I20",
@@ -28,7 +30,8 @@
    "zone": "Extramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "One of the largest houses known at Timgad, built outside the city wall around two courts, with private baths tucked into one corner. A row of shops lined the street front, each on its own with no way through to the house, so business and family life sat side by side without mixing. In later centuries the ruins were put to other uses, with kilns and Christian graves among the old rooms."
   },
   {
    "grid_id": "TIMG.E-NW.I20.H2",
@@ -88,7 +91,8 @@
    "zone": "Extramural SW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "The best known of Timgad's grand houses, linked to M. Plotius Faustus Sertius and his wife, the couple who gave the city its market. It was built over the line of the original town wall, with a columned entrance on the <em>cardo</em>, two courts one behind the other and a basin that Ballu thought was a fish pond. Shops and street rooms wrapped around the outside, so even a house this grand lived right up against the working street."
   },
   {
    "grid_id": "TIMG.E-SW.I10",
@@ -138,7 +142,8 @@
    "zone": "Extramural SW",
    "type_class": "Elite house",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "This house sits inside the Donatist quarter west of the Capitol and takes its name from Optatus, the Donatist bishop named in one of its mosaic inscriptions. It was arranged around a colonnaded court with the mosaic rooms on the west. Only part of a plan of it was ever published, so a good deal about the house, even where its front door was, is still open."
   },
   {
    "grid_id": "TIMG.E-SW.I2",
@@ -148,7 +153,8 @@
    "zone": "Extramural SW",
    "type_class": "Mixed-use / other",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu took this building by the Lambèse gate for a warehouse, since carts had worn down the curb where they backed up to unload, and he thought a raised walk inside might have been a platform for sales. Christofle, who finished clearing it, saw a complete villa with two courts, heated baths and a Medusa mosaic. It may well have been both, since work and home shared walls all over this city."
   },
   {
    "grid_id": "TIMG.E-SW.I2.H2",
@@ -188,7 +194,8 @@
    "zone": "Extramural SW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Named for its mosaic of a hermaphrodite attended by two women, now in the museum, this large house stood just outside the south wall of the original town. Shops lined one side under a portico, while visitors came in from the street of the baths and walked through a long room and a hall before they reached the columned court. That slow approach through the house may well have been the point."
   },
   {
    "grid_id": "TIMG.E-SW.I5.H2",
@@ -248,7 +255,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A house on the corner of the city's two great streets, with shops along the <em>decumanus</em> closed off from the home behind them by a solid wall. Inside were private baths and three fine mosaics, one of them a nereid carried by a marine centaur that Ballu thought was the best preserved found at Timgad up to then."
   },
   {
    "grid_id": "TIMG.NE.I10",
@@ -258,7 +266,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A very ruined house, known mostly from a scrap of basketwork mosaic that Germain recorded and from later plans of the city. The excavators left no description of it, so the ground itself has to do most of the talking."
   },
   {
    "grid_id": "TIMG.NE.I11",
@@ -268,7 +277,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "The western of two houses squeezed into the strip between the Great East Baths and the street north of the library. Ballu describes it as cut in two by a corridor, with a well right by the street the two houses shared."
   },
   {
    "grid_id": "TIMG.NE.I12",
@@ -278,7 +288,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "The eastern of two houses in the narrow strip behind the Great East Baths. Ballu mentions makeshift buildings leaned up against the baths after older blocks had been knocked down to make room for the bath building, which gives a sense of how people kept finding room to live around the big public projects."
   },
   {
    "grid_id": "TIMG.NE.I13",
@@ -288,7 +299,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A house on the <em>cardo</em> north of the library, entered from the side street into a paved atrium with a fountain. The rooms to the north sat lower than the ones to the south, so moving through this house also meant moving up and down."
   },
   {
    "grid_id": "TIMG.NE.I14",
@@ -298,7 +310,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu thought this house was luxurious in its prime, with a mosaic of interlaced squares and a paved atrium, before it was demolished and lived in again for a long time afterwards. Someone also engraved a small figure of a dancer on one of its limestone slabs, a small trace of a person among all the walls."
   },
   {
    "grid_id": "TIMG.NE.I15",
@@ -308,7 +321,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu didn't find this house very interesting, with its paved atrium, its basin and a room at the centre that he thought was rather poorly defined. I wonder about that middle room, though, because the spaces nobody can name are often the ones a household used the most."
   },
   {
    "grid_id": "TIMG.NE.I16",
@@ -318,7 +332,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "None of the excavators left a description of this block, so it's known only from later plans of the city, which show it filled with rows of rooms."
   },
   {
    "grid_id": "TIMG.NE.I17",
@@ -328,7 +343,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A block that went undescribed when it was cleared, with several rows of rooms inside. Andrew Wilson marks one of its corner rooms as a textile workshop, which would fit with how much cloth was being worked in this part of the city."
   },
   {
    "grid_id": "TIMG.NE.I18",
@@ -338,7 +354,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A house next to the Great East Baths, split down the middle by a long wall, with the atrium and main rooms on one side and a few larger rooms on the other, one of them probably a storeroom. Four sandstone troughs were set up in it later, and Ballu put them down to the Byzantine horsemen who stayed in the city."
   },
   {
    "grid_id": "TIMG.NE.I19",
@@ -348,7 +365,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "The first house on Ballu's walk through the city in 1903, with a portico on the <em>cardo</em> raised on steps so that it stayed level while the street sloped away. A wall divides the inside in two, with a columned atrium on one side and a cluster of rooms around a central one on the other."
   },
   {
    "grid_id": "TIMG.NE.I2",
@@ -358,7 +376,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Four big shops opened under the portico on the <em>decumanus</em>, two of them over cellars, and a continuous wall kept them apart from the house. The house had its own ways out to the street, and a paved atrium with a reception room beside it. That room had a wonderful mosaic full of birds, including a kingfisher over water and a stork eating a grasshopper."
   },
   {
    "grid_id": "TIMG.NE.I20",
@@ -368,7 +387,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A wide paved vestibule led to both the atrium and the <em>tablinum</em>, so it was probably one of the busier parts of the house. Ballu found a stone table still in place in the vestibule, and nine mangers in the atrium from the days when Byzantine horses were kept there."
   },
   {
    "grid_id": "TIMG.NE.I21",
@@ -378,7 +398,8 @@
    "zone": "Intramural NE",
    "type_class": "Residential block",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Home to what Touatia Amraoui calls the largest fullery in Timgad, with a well and a row of stone compartments for the tubs where cloth was cleaned. The workshop had its own openings on the street and was closed off from the living quarters, although I'd imagine the smell and the noise paid no attention to the wall between them."
   },
   {
    "grid_id": "TIMG.NE.I22",
@@ -388,7 +409,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "The outer walls of this block are clear, but very little of the inside survives. No excavator described it, so for now it's one of the quieter corners of the north-east quarter."
   },
   {
    "grid_id": "TIMG.NE.I23",
@@ -398,7 +420,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "One of the fullery houses Ballu cleared in 1911. It had a fine storeroom and a shop as well as a room fitted with vats for fulling cloth, so storing, selling and cloth work may all have gone on under the same roof as family life."
   },
   {
    "grid_id": "TIMG.NE.I24",
@@ -408,7 +431,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu gave this block only a couple of sentences, noting two atria with wells and a room with a fulling tub. Two courts under one roof makes me wonder whether more than one household lived here, or one household with two very different sides to it."
   },
   {
    "grid_id": "TIMG.NE.I25",
@@ -418,7 +442,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "You came up a few steps from the <em>cardo</em> into a vestibule with mosaic floors and straight on to the atrium, with private baths off to one side. Centuries later the Byzantines built a small Christian basilica into the ruins of the east part of the house and turned the cold pool of the baths into its baptistery, so the house ended up having a whole second life."
   },
   {
    "grid_id": "TIMG.NE.I26",
@@ -428,7 +453,8 @@
    "zone": "Intramural NE",
    "type_class": "Residential block",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A row of small shops on the north street, with amphora remains that may point to stored oil, and only faint traces of the rooms behind them."
   },
   {
    "grid_id": "TIMG.NE.I27",
@@ -438,7 +464,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A block with a small fullery in one corner, where terracotta tubs were set in stone compartments beside a well. The workshop took up only a small part of the block, and people may well have been living just on the other side of its walls."
   },
   {
    "grid_id": "TIMG.NE.I28",
@@ -448,7 +475,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A small fullery with a well and tubs took up one corner of this block. Touatia Amraoui reads it as a workshop run from inside the household, which would put the cloth work and the family under one roof."
   },
   {
    "grid_id": "TIMG.NE.I29",
@@ -458,7 +486,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu found this house split into two equal halves by a party wall, with a well, vats and basins in each, and concluded that two dyers had lived and worked here. It's a good example of how closely packed the textile trades were in this quarter."
   },
   {
    "grid_id": "TIMG.NE.I3",
@@ -468,7 +497,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Four shops faced the <em>decumanus</em> under a portico, with a limestone-paved atrium and its rooms behind them. Ballu thought this badly damaged house was less interesting than its neighbours, but the pattern it follows, shops in front and home behind, is one of the most telling things about this street."
   },
   {
    "grid_id": "TIMG.NE.I30",
@@ -478,7 +508,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A block on the east boulevard whose inside walls had almost entirely disappeared by the time Ballu described it. He could still make out a paved atrium, traces of mosaic and the remains of heated rooms, so it must have been a comfortable house once."
   },
   {
    "grid_id": "TIMG.NE.I32",
@@ -488,7 +519,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A house just inside the north side of the city, with shops on the boulevard and an open space at its centre where Ballu thought the atrium used to be. About a third of the block had no way through to the rest, so more than one household probably shared it."
   },
   {
    "grid_id": "TIMG.NE.I33",
@@ -498,7 +530,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "The last block Ballu cleared in the north-east quarter in 1911, which he says was used by two dyers, one on each side of a dividing wall. Between them they had basins, terracotta tubs and a well, along with a few shops facing the streets."
   },
   {
    "grid_id": "TIMG.NE.I34",
@@ -508,7 +541,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu calls this a dyers' house, but it also had a fine paved atrium with a big well and a curved wall standing behind it. The atrium seems to have been tucked away from the street, so it may have been kept for people the household had chosen to let in."
   },
   {
    "grid_id": "TIMG.NE.I35",
@@ -518,7 +552,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu says two craftsmen lived side by side here, one on each side of a long wall. One room had a well and two large vessels for fulling cloth, and others had vats and basins, so work took up a good share of the space they lived in."
   },
   {
    "grid_id": "TIMG.NE.I4",
@@ -528,7 +563,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Five shops lined the <em>decumanus</em> in front of this house, which had a central court and its own small baths. In the Byzantine period its hall was turned into a stable with stone troughs, and earlier visitors had taken the ruin for an inn."
   },
   {
    "grid_id": "TIMG.NE.I7.H1",
@@ -538,7 +574,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "notdrawable"
+   "status": "notdrawable",
+   "summary": "Nothing of this house has ever been found. The library stands over the whole block, and Ballu reasoned that a private house must have been knocked down to make way for it, perhaps even the donor's own, though nothing confirms that."
   },
   {
    "grid_id": "TIMG.NE.I8",
@@ -548,7 +585,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A house with two atria, one reached through a vestibule that bends before it lets you in, the other with an octagonal well and its own door on the side street. A mosaic-floored portico led on to the <em>tablinum</em>, which took its light from the street behind. Stone mangers show that horses were kept here later on."
   },
   {
    "grid_id": "TIMG.NE.I9",
@@ -558,7 +596,8 @@
    "zone": "Intramural NE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Not much of this house survived apart from traces of thresholds, a central atrium and what was left of one important room. It stood beside the only paved street of the four around it, the one that runs down toward the House of the Gardens (<em>Maison des Jardinières</em>)."
   },
   {
    "grid_id": "TIMG.NW.I1",
@@ -568,7 +607,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A house on the corner of the two main streets, with porticoes on both and large shops at the front, one of them with a cellar. Behind the shops were a long mosaic-floored room with a well and a small paved atrium. It's not the grand columned court you might expect at the best address in the city."
   },
   {
    "grid_id": "TIMG.NW.I10",
@@ -578,7 +618,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Ballu concluded that three families shared this block, with a party wall down the middle, two dwellings on one side and a larger one with a cellar and shops on the other."
   },
   {
    "grid_id": "TIMG.NW.I11",
@@ -588,7 +629,8 @@
    "zone": "Intramural NW",
    "type_class": "Elite house",
    "mapping_confidence": "high",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house facing the <em>cardo</em> with a paved court and four corner columns around a basin and well. In one corner were private baths with a whole sequence of heated rooms and a small cold plunge, a real luxury inside a single city block."
   },
   {
    "grid_id": "TIMG.NW.I12",
@@ -598,7 +640,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "The home of Lucius Julius Januarius, whose name we know from two dedications his son-in-law made for the baths. The bath suite was small but complete, with a mosaic-floored vestibule, a cold pool and heated rooms, and the house pushed out onto the street beside it. A Christian church was later built over part of it."
   },
   {
    "grid_id": "TIMG.NW.I13",
@@ -608,7 +651,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Most of this house was lost when its remains were reused for the entrance to the Byzantine basilica, so little can be said about how it was laid out."
   },
   {
    "grid_id": "TIMG.NW.I14",
@@ -618,7 +662,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "high",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A densely divided block with two paved courts, each with its own basin, both on the same side of the building. Ballu found the pairing unusual, and two families may have divided the block between them."
   },
   {
    "grid_id": "TIMG.NW.I15",
@@ -628,7 +673,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Only the south half of this house is still readable, with an entrance between two large corner rooms leading in to a central room with a paved atrium beside it. After the house fell into ruin, Christian graves were dug among its walls."
   },
   {
    "grid_id": "TIMG.NW.I16",
@@ -638,7 +684,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house on the <em>cardo</em> whose entrance still had its door jambs and stone lintel in place when Ballu cleared it. The <em>tablinum</em> lay across the court from the way in."
   },
   {
    "grid_id": "TIMG.NW.I17",
@@ -648,7 +695,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Corfidius Crementius, a priest of the imperial cult, rebuilt this house, and his inscription was found in the atrium. A paved corridor served all the rooms, with a stair and latrines by the entrance. Ballu found stores of wheat and barley burnt black with the grains still whole, so this is one of the few houses at Timgad where we can almost see the last day."
   },
   {
    "grid_id": "TIMG.NW.I18",
@@ -658,7 +706,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house with a six-columned atrium paved in brick laid in chevrons, and a well under a carved stone cap that Ballu compared to Byzantine work. The <em>tablinum</em> opened onto the court through three bays."
   },
   {
    "grid_id": "TIMG.NW.I19",
@@ -668,7 +717,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Only a corner of this house survived, but it came with a small mosaic of a sea goddess on a shell, carried by two winged figures with dolphins alongside."
   },
   {
    "grid_id": "TIMG.NW.I2",
@@ -678,7 +728,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Four shops stood under the portico on the <em>decumanus</em>, one of them with a cellar, while the house itself was entered around the corner, under a small porch with two columns. A paved vestibule led between columns to an atrium with a fountain, so people coming in off a busy street may well have heard the water first. The rooms at the back feel like a quieter world, further from the show at the front."
   },
   {
    "grid_id": "TIMG.NW.I20",
@@ -688,7 +739,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house on the western boulevard, with rooms set all around a central square space that served as its atrium."
   },
   {
    "grid_id": "TIMG.NW.I21",
@@ -698,7 +750,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house on the <em>cardo</em> with a paved vestibule, a single shop and a large room with a well in the middle. One corner room was split in two by a stone pillar, and each half had its own door on the street."
   },
   {
    "grid_id": "TIMG.NW.I22",
@@ -708,7 +761,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Steps led up from the street into this house, which had a columned walk along one side of its atrium. What was left of a staircase points to an upper floor, something that's easy to forget when all we have are the ground plans."
   },
   {
    "grid_id": "TIMG.NW.I23",
@@ -718,7 +772,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house in two parts that showed signs of a fire. An inscription to Marcus Aurelius was among the finds."
   },
   {
    "grid_id": "TIMG.NW.I24",
@@ -728,7 +783,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house laid out in three divisions around a central atrium, with the southern part opening onto the streets on two sides."
   },
   {
    "grid_id": "TIMG.NW.I25",
@@ -738,7 +794,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A well preserved house, entered on its central axis into a paved atrium with porticoes on all four sides. The square basin in the middle had a fountain that Ballu thought sent up a jet of water, topped with a marble pine cone, and the <em>tablinum</em> opened just beyond it. Some of the smaller rooms on the east side had their own doors on the street."
   },
   {
    "grid_id": "TIMG.NW.I26",
@@ -748,7 +805,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house in two parts with no way between them, with a shop, a small court and a <em>tablinum</em> among its rooms. Two households, or one family renting out half of its home, would both make sense of it."
   },
   {
    "grid_id": "TIMG.NW.I27",
@@ -758,7 +816,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Almost completely demolished in antiquity, with its stone reused in later buildings on the street beside it. Ballu could still make out two dwellings, each with an atrium and a well."
   },
   {
    "grid_id": "TIMG.NW.I28",
@@ -768,7 +827,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Built over an earlier house and divided into three parts, each with its own paved atrium, which Ballu read as the homes of three families."
   },
   {
    "grid_id": "TIMG.NW.I29",
@@ -778,7 +838,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house in the first row of the north-west quarter, near the secondary north gate."
   },
   {
    "grid_id": "TIMG.NW.I3",
@@ -788,7 +849,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Shops opened under the portico at the front of this house, while the people who lived here came in from the side street. Their entrance led into a big paved vestibule with a staircase right by the door, so going upstairs may not have meant walking through the rest of the house. It makes you wonder who lived on that upper floor, whether family, tenants or guests."
   },
   {
    "grid_id": "TIMG.NW.I30",
@@ -798,7 +860,8 @@
    "zone": "Intramural NW",
    "type_class": "Residential block",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A block on the corner of two boulevards, divided into equal halves by a double wall with no opening. One of the corner shops still had three fullers' vats, so cloth was being worked right on the edge of the grid."
   },
   {
    "grid_id": "TIMG.NW.I4",
@@ -808,7 +871,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu thought this block had been split into two nearly equal halves by a long wall. The east half had shops on the portico and a small storeroom at the corner, while the west half had stone-paved rooms and a short flight of steps in one of the rooms at the front. One room was even built out over the sloping street, so the street's own paving became its floor."
   },
   {
    "grid_id": "TIMG.NW.I5",
@@ -818,7 +882,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Ballu describes this house as two buildings joined together, with rooms pushed out into the streets around it and part of a street built over. Timgad started out as a very neat grid, and houses like this one show people reshaping it, one addition at a time."
   },
   {
    "grid_id": "TIMG.NW.I6",
@@ -828,7 +893,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Famous for its mosaic of Diana surprised at her bath by Actaeon, which was hidden under a layer of cement until a cleaning in 1902 brought it out, along with an inscription that may be the mosaicist's signature. The room with the mosaic opened wide onto the rest of the house between two columns, so the picture may have been meant for more people than the ones sitting in the room."
   },
   {
    "grid_id": "TIMG.NW.I7",
@@ -838,7 +904,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Two things side by side, a narrow strip of rooms on the west that Ballu took for shops, and a house around a columned atrium with a basin and a cistern. The atrium probably wasn't easy to see from the street, which would have kept the heart of the house for the people who lived there."
   },
   {
    "grid_id": "TIMG.NW.I8",
@@ -848,7 +915,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A house in two very different halves, with two very big rooms on the west and smaller ones on the east, one of them with a curved side. Nobody recorded what the big rooms were used for, although a business of some kind is a fair guess."
   },
   {
    "grid_id": "TIMG.NW.I9",
@@ -858,7 +926,8 @@
    "zone": "Intramural NW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Divided from north to south like the house next to it, with a cellar and a small basin on one side and a row of plainer rooms on the other. It may have been more than one home, since the two sides don't have much in common."
   },
   {
    "grid_id": "TIMG.SE.I12",
@@ -918,7 +987,8 @@
    "zone": "Intramural SE",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A compact and carefully planned house beside the Forum, with a door on the <em>decumanus</em> leading through a vestibule to a columned court. Stone planters ran around the middle of the court, crowned with double-faced heads, and the <em>tablinum</em> opened at the far end. Ballu took it for the home of a magistrate or someone else important, because it stood in a space reserved for public buildings, and the whole house does feel arranged around the visitor walking in."
   },
   {
    "grid_id": "TIMG.SE.I27",
@@ -1018,7 +1088,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house with an atrium that opened through a wide columned bay onto a fine room once paved in mosaic, with the other rooms set around the court."
   },
   {
    "grid_id": "TIMG.SW.I14",
@@ -1028,7 +1099,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Rooms and corridors ran around an atrium that kept its <em>impluvium</em> and much of its blue limestone paving. Late in its life one room was fitted with mangers, so animals ended up living where people once had."
   },
   {
    "grid_id": "TIMG.SW.I15",
@@ -1038,7 +1110,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house with doors on three different streets and a paved court on its south side that opened through wide bays into the rooms around it."
   },
   {
    "grid_id": "TIMG.SW.I17",
@@ -1048,7 +1121,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house standing north-west of the theatre court, with a portico along the street."
   },
   {
    "grid_id": "TIMG.SW.I19",
@@ -1058,7 +1132,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house with a seven-column portico on the southern <em>cardo</em>, close to the Small Central Baths. Rebuffat counts it among the city's complete peristyle houses."
   },
   {
    "grid_id": "TIMG.SW.I20",
@@ -1068,7 +1143,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "The west part of this house was full of rooms, while the south part had no inner walls at all, and Ballu wondered whether it had been a garden."
   },
   {
    "grid_id": "TIMG.SW.I22",
@@ -1078,7 +1154,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house just west of the theatre court, directly south of the twenty-first house on Ballu's list."
   },
   {
    "grid_id": "TIMG.SW.I23",
@@ -1088,7 +1165,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A solid party wall splits this block into two parts, the east one entered from the Curia street through a long vestibule."
   },
   {
    "grid_id": "TIMG.SW.I24",
@@ -1098,7 +1176,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Cut in two by a party wall, with an atrium on each side of it, so most likely two homes under one roof. A street fountain linked it to Ballu's twenty-second house."
   },
   {
    "grid_id": "TIMG.SW.I25",
@@ -1108,7 +1187,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house with two doors on the Museum street, several rooms and one very large space that was never divided."
   },
   {
    "grid_id": "TIMG.SW.I27",
@@ -1118,7 +1198,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house in the southern part of the city, between the last of the <em>decumani</em> and the south boulevard."
   },
   {
    "grid_id": "TIMG.SW.I28",
@@ -1128,7 +1209,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A square house on the south boulevard, near the end of the route Ballu followed in 1903."
   },
   {
    "grid_id": "TIMG.SW.I29",
@@ -1138,7 +1220,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A party wall runs down the middle of this block, with a paved atrium and its rooms on one side and a second set of rooms on the other."
   },
   {
    "grid_id": "TIMG.SW.I3",
@@ -1148,7 +1231,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house facing the <em>decumanus</em> behind a portico, with a heated room in its south-east corner."
   },
   {
    "grid_id": "TIMG.SW.I30",
@@ -1158,7 +1242,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "The last house on Ballu's walk through the city in 1903, in the south-west corner of the original grid."
   },
   {
    "grid_id": "TIMG.SW.I4",
@@ -1168,7 +1253,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house just south of the <em>decumanus</em>, between the southern <em>cardo</em> and the Museum street."
   },
   {
    "grid_id": "TIMG.SW.I5",
@@ -1178,7 +1264,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "Named for its blue granite basin with a rounded end and pink marble columns, this house joined two city blocks by building right over the street between them. The best room opened onto the court and its water through three bays, with a fine mosaic on the floor. The half on the main street was badly destroyed, so we know the private heart of this house much better than the face it showed to the city."
   },
   {
    "grid_id": "TIMG.SW.I7",
@@ -1188,7 +1275,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "high",
-   "status": "drawn"
+   "status": "drawn",
+   "summary": "A house on the other side of the wall from the forum's prison cells, with a paved atrium, cellars and a stair to an upper floor that is now lost. Ballu wondered whether its plastered basements meant that it had been the city's storerooms."
   },
   {
    "grid_id": "TIMG.SW.I8",
@@ -1198,7 +1286,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "Ballu thought two families lived here, on either side of a wall that still let them pass from one part to the other. Each side had its own way out to the street."
   },
   {
    "grid_id": "TIMG.SW.I9",
@@ -1208,7 +1297,8 @@
    "zone": "Intramural SW",
    "type_class": "House",
    "mapping_confidence": "medium",
-   "status": "pending"
+   "status": "pending",
+   "summary": "A house one block south of the <em>decumanus</em>, with the Museum street along its west side."
   },
   {
    "grid_id": "TIMG.UNK.H10",
