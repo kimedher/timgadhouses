@@ -733,14 +733,14 @@
   },
   {
    "grid_id": "TIMG.NW.I20",
-   "name_en": "Atrium House NW Quarter Row 3 Position 1",
+   "name_en": "House NW Quarter Row 3 Position 1",
    "name_fr": "Maison à atrium nord-ouest quartier, 3e rangée, position 1",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "type_class": "Residential block",
-   "mapping_confidence": "medium",
-   "status": "pending",
-   "summary": "A house on the western boulevard, with rooms set all around a central square space that served as its atrium."
+   "type_class": "House",
+   "mapping_confidence": "high",
+   "status": "drawn",
+   "summary": "A house on the western boulevard with its rooms set around a square room in the middle, which Ballu thought was the <em>atrium</em>. By the time he excavated it the paving was gone and the basin had been moved into the room just north of it. The room west of the <em>atrium</em> was paved in stone, and the big room on the east, which still had part of its paving, had a door onto the street."
   },
   {
    "grid_id": "TIMG.NW.I21",
