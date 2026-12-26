@@ -3,10 +3,18 @@ layout: page
 title: Methods
 subtitle: The tools, theories, and assumptions this project rests on.
 permalink: /methods/
-last_updated: 2026-12-16
+last_updated: 2026-12-26
 ---
 
 Every claim this project makes about Timgad rests on a set of methods, and each method carries its own assumptions. This page is the short version of what those methods are, why they were chosen, and whose work they draw on.
+
+## Drawing what's left
+
+Before a house can be analyzed it has to be drawn, and drawing it means deciding, line by line, what counts as a wall. I compare the excavators' plans with what still shows on the ground in satellite imagery, and where the two disagree, the ground comes first. Every wall then gets a grade, <span class="hl-blue">certain, probable or uncertain</span>, so that a plan shows how sure I am as well as what I drew.
+
+Here's a made-up block to try it on.
+
+{% include is-this-a-wall.html %}
 
 ## Space syntax
 
