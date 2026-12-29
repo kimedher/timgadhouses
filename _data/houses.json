@@ -700,14 +700,14 @@
   },
   {
    "grid_id": "TIMG.NW.I18",
-   "name_en": "Atrium House NW Quarter Row 3 Position 3",
+   "name_en": "House NW Quarter Row 3 Position 3",
    "name_fr": "Maison à atrium nord-ouest quartier, 3e rangée, position 3",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "type_class": "Residential block",
-   "mapping_confidence": "medium",
-   "status": "pending",
-   "summary": "A house with a six-columned atrium paved in brick laid in chevrons, and a well under a carved stone cap that Ballu compared to Byzantine work. The <em>tablinum</em> opened onto the court through three bays."
+   "type_class": "House",
+   "mapping_confidence": "high",
+   "status": "drawn",
+   "summary": "A house built around a stone-paved court with a half-round sandstone basin and a well, which had a carved stone cap that Ballu thought looked Byzantine. Its portico had six columns and a brick floor laid in a herringbone pattern."
   },
   {
    "grid_id": "TIMG.NW.I19",
