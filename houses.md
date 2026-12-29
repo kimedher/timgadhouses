@@ -3,7 +3,7 @@ layout: page
 title: Houses
 subtitle: Where work and home shared walls in Roman Timgad.
 permalink: /houses/
-last_updated: 2026-12-17
+last_updated: 2026-12-28
 ---
 
 Walking through the limestone-paved streets of Timgad's northeastern quarter in the second century CE, you would have encountered a sensory landscape coming from inside people's homes: the rhythmic pounding of fullers' feet treading cloth in their stalls, the sharp yet distinct smell of urine used in the cleaning process to break down the oils in wool, warm steam rising from the heated basins, and the slap of water in the stations where cloth was rinsed.
@@ -28,6 +28,33 @@ Timgad preserves more than a hundred excavated houses, among the largest single-
 Most of what we can read about these houses lives in three kinds of evidence. First, <span class="hl-blue">archaeological documentation</span>, from the French excavation reports beginning in the 1880s through Germain's 1969 catalog of the mosaics and more recent analytical work by Rebuffat, Amraoui, and Ardeleanu. Second, <span class="hl-blue">epigraphic evidence</span>, especially the foundation inscription of the colony and the civic inscriptions that fix the households in a social world of named local elites. Third, <span class="hl-blue">literary sources</span> like Procopius, Apuleius, and the North African church fathers Tertullian and Augustine, useful for context, thin on domestic specifics.
 
 Each kind of evidence carries its own distortions, and each is being read here alongside the others. The [Methods page](/methods/) lays out how.
+
+## What does a house leave behind?
+
+{% include house-leaves-behind.html %}
+
+<div class="subsection-refs">
+  <p>Amraoui, Touatia. 2020. "The Archaeology of Urban Workshops in the Roman Maghreb." In <em>Urban Space and Urban History in the Roman World</em>, edited by Miko Flohr, 221–240. London: Routledge.</p>
+  <p>Amraoui, Touatia. 2020. "Crafts in Roman North Africa: Some Examples of Technical Transfer and Permanence through Grain Mills and Fullonicae." In <em>Mobile Technologies in the Ancient Sahara and Beyond</em>, edited by Chloë N. Duckworth, Aurélie Cuénod, and David J. Mattingly, 115–142. Cambridge: Cambridge University Press.</p>
+  <p>Ballu, Albert. 1897a. <em>Guide de Timgad (antique Thamugadi)</em>. Paris: Ernest Leroux.</p>
+  <p>———. 1897b. <em>Les ruines de Timgad (antique Thamugadi)</em>. Paris: Ernest Leroux.</p>
+  <p>———. 1903. <em>Les ruines de Timgad: nouvelles découvertes</em>. Paris: Ernest Leroux.</p>
+  <p>———. 1905. Report on the excavations of 1904. <em>Bulletin archéologique du Comité des travaux historiques et scientifiques</em>.</p>
+  <p>———. 1906. "Fouilles archéologiques d'Algérie en 1905." <em>Bulletin archéologique du Comité des travaux historiques et scientifiques</em>.</p>
+  <p>———. 1911. <em>Les ruines de Timgad: sept années de découvertes (1903–1910)</em>. Paris: Neurdein.</p>
+  <p>———. 1923. <em>Rapport sur les travaux de fouilles et de consolidations effectués en 1922 aux Monuments historiques de l'Algérie</em>. Algiers: Jules Carbonel.</p>
+  <p>———. 1924. <em>Rapport officiel sur les fouilles et travaux des Monuments historiques pendant l'exercice 1923</em>. Algiers: Jules Carbonel.</p>
+  <p>Boeswillwald, Émile, René Cagnat, and Albert Ballu. 1905. <em>Timgad, une cité africaine sous l'Empire romain</em>. Paris: Leroux.</p>
+  <p>Ellis, Steven J. R. 2018. <em>The Roman Retail Revolution: The Socio-Economic World of the Taberna</em>. Oxford: Oxford University Press.</p>
+  <p>Flohr, Miko. 2013. <em>The World of the Fullo: Work, Economy, and Society in Roman Italy</em>. Oxford: Oxford University Press.</p>
+  <p>Germain, Suzanne. 1969. <em>Les mosaïques de Timgad: étude descriptive et analytique</em>. Paris: CNRS.</p>
+  <p>Mols, Stephan. 2007–2008. "Ancient Roman Household Furniture and Its Use: From Herculaneum to the Rhine." <em>Anales de Prehistoria y Arqueología</em> 23–24: 145–160.</p>
+  <p>Poehler, Eric. 2011. "Where to Park? Carts, Stables, and the Economics of Transport in Pompeii." In <em>Rome, Ostia, Pompeii: Movement and Space</em>, edited by Ray Laurence and David J. Newsome, 194–214. Oxford: Oxford University Press.</p>
+  <p>———. 2024. "Traffic, Movement, and the Urban Streetscape." In <em>A Companion to Cities in the Greco-Roman World</em>, edited by Miko Flohr and Arjan Zuiderhoek, 169–184. Hoboken, NJ: Wiley-Blackwell.</p>
+  <p>Pozo, Salvador F. 2023–2024. "Mobiliario doméstico en bronce de la Hispania romana, provincia Baetica: klinai/lechos, apliques de fulcra/reposabrazos, soportes, veladores, authepsae." <em>Mainake</em> 41–42: 319–362.</p>
+  <p>Thébert, Yvon. 1987. "Private Life and Domestic Architecture in Roman Africa." In <em>A History of Private Life</em>, vol. 1, edited by Paul Veyne, 313–409. Cambridge, MA: Belknap Press.</p>
+  <p>Wilson, Andrew. 2001. "Timgad and Textile Production." In <em>Economies Beyond Agriculture in the Classical World</em>, edited by David J. Mattingly and John Salmon, 271–296. London: Routledge.</p>
+</div>
 
 ## Why this matters now
 
