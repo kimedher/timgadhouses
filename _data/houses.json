@@ -755,13 +755,13 @@
   },
   {
    "grid_id": "TIMG.NW.I22",
-   "name_en": "Atrium House NW Quarter Row 2 Position 4",
+   "name_en": "House NW Quarter Row 2 Position 4",
    "name_fr": "Maison à atrium nord-ouest quartier, 2e rangée, position 4",
    "quadrant": "NW",
    "zone": "Intramural NW",
-   "type_class": "Residential block",
-   "mapping_confidence": "medium",
-   "status": "pending",
+   "type_class": "House",
+   "mapping_confidence": "high",
+   "status": "drawn",
    "summary": "Steps led up from the street into this house, which had a columned walk along one side of its atrium. What was left of a staircase points to an upper floor, something that's easy to forget when all we have are the ground plans."
   },
   {
